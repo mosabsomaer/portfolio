@@ -8,7 +8,6 @@ This project was created with [Better-T-Stack](https://github.com/AmanVarshney01
 - **Astro** - The web framework for content-driven websites
 - **TailwindCSS** - Utility-first CSS for rapid UI development
 - **Biome** - Linting and formatting
-- **Vite+** - Unified Vite toolchain, workspace task runner, linting, and formatting
 
 ## Getting Started
 
@@ -54,11 +53,9 @@ Run standalone Node/Bun tools that use Varlock from the owning app directory so 
 
 For more details, see the guide on [Deploying to Vercel](https://www.better-t-stack.dev/docs/guides/vercel).
 
-## Git Hooks and Formatting
+## Formatting and Linting
 
-- Optional native Vite+ hooks: `bun run hooks:setup`
-- Docs: [Vite+ commit hooks](https://viteplus.dev/guide/commit-hooks)
-- Run checks: `bun run check`
+- Biome handles formatting and linting: `bun run check`
 
 ## Project Structure
 
@@ -72,13 +69,10 @@ portfolio/
 
 - `bun run dev`: Start all applications in development mode
 - `bun run build`: Build all applications
-- `bun run dev:web`: Start only the web application
 - `bun run check-types`: Check TypeScript types across all apps
-- `bun run check`: Run Vite+ format/lint checks and workspace TypeScript checks
-- `bun run lint`: Run Vite+ lint checks
-- `bun run format`: Run Vite+ formatting
-- `bun run staged`: Run Vite+ checks against staged files
-- `bun run hooks:setup`: Install Vite+ native Git hooks with `vp config`
+- `bun run check`: Format and lint with Biome, applying safe fixes
+- `bun run lint`: Lint with Biome
+- `bun run format`: Format with Biome
 - `bun run deploy:setup`: Link this repo to a Vercel project (first-time setup)
 - `bun run dev:vercel`: Run the Vercel Services dev environment locally
 - `bun run env:preview`: Sync local env files to the Vercel preview environment

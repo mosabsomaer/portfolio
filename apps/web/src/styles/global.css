@@ -1,8 +1,238 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+@import "@fontsource-variable/inter";
+@import "@fontsource-variable/noto-sans-arabic";
+@import "@fontsource-variable/newsreader";
 
-/* Add your theme customizations here. */
-/* See the TailwindCSS v4 docs for more info: https://tailwindcss.com/docs/v4-beta */
+@custom-variant dark (&:is(.dark *));
 
+/* 20px base on a 1.333 (perfect fourth) scale: each step is the one below times 1.333. */
 @theme {
-  --font-sans: "Inter", sans-serif;
+	--text-xs: 0.7035rem;
+	--text-xs--line-height: 1.5;
+	--text-sm: 0.9377rem;
+	--text-sm--line-height: 1.5;
+	--text-base: 1.25rem;
+	--text-base--line-height: 1.6;
+	--text-lg: 1.6663rem;
+	--text-lg--line-height: 1.4;
+	--text-xl: 2.2211rem;
+	--text-xl--line-height: 1.3;
+	--text-2xl: 2.9607rem;
+	--text-2xl--line-height: 1.2;
+	--text-3xl: 3.9466rem;
+	--text-3xl--line-height: 1.1;
+	--text-4xl: 5.2608rem;
+	--text-4xl--line-height: 1.1;
+	--text-5xl: 7.0126rem;
+	--text-5xl--line-height: 1;
+}
+
+@theme inline {
+	--font-heading: var(--font-sans);
+	--font-sans: "Inter Variable", "Noto Sans Arabic Variable", sans-serif;
+	--font-serif: "Newsreader Variable", "Noto Sans Arabic Variable", serif;
+	--color-sidebar-ring: var(--sidebar-ring);
+	--color-sidebar-border: var(--sidebar-border);
+	--color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+	--color-sidebar-accent: var(--sidebar-accent);
+	--color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+	--color-sidebar-primary: var(--sidebar-primary);
+	--color-sidebar-foreground: var(--sidebar-foreground);
+	--color-sidebar: var(--sidebar);
+	--color-chart-5: var(--chart-5);
+	--color-chart-4: var(--chart-4);
+	--color-chart-3: var(--chart-3);
+	--color-chart-2: var(--chart-2);
+	--color-chart-1: var(--chart-1);
+	--color-ring: var(--ring);
+	--color-input: var(--input);
+	--color-border: var(--border);
+	--color-destructive: var(--destructive);
+	--color-accent-foreground: var(--accent-foreground);
+	--color-accent: var(--accent);
+	--color-muted-foreground: var(--muted-foreground);
+	--color-muted: var(--muted);
+	--color-secondary-foreground: var(--secondary-foreground);
+	--color-secondary: var(--secondary);
+	--color-primary-foreground: var(--primary-foreground);
+	--color-primary: var(--primary);
+	--color-popover-foreground: var(--popover-foreground);
+	--color-popover: var(--popover);
+	--color-card-foreground: var(--card-foreground);
+	--color-card: var(--card);
+	--color-foreground: var(--foreground);
+	--color-background: var(--background);
+	--radius-sm: calc(var(--radius) * 0.6);
+	--radius-md: calc(var(--radius) * 0.8);
+	--radius-lg: var(--radius);
+	--radius-xl: calc(var(--radius) * 1.4);
+	--radius-2xl: calc(var(--radius) * 1.8);
+	--radius-3xl: calc(var(--radius) * 2.2);
+	--radius-4xl: calc(var(--radius) * 2.6);
+}
+
+:root {
+	--background: oklch(1 0 0);
+	--foreground: oklch(0.1448 0 0);
+	--card: oklch(1 0 0);
+	--card-foreground: oklch(0.1448 0 0);
+	--popover: oklch(1 0 0);
+	--popover-foreground: oklch(0.1448 0 0);
+	--primary: oklch(0.5367 0.2118 28.4012);
+	--primary-foreground: oklch(0.9793 0.0207 166.1129);
+	--secondary: oklch(0.9674 0.0013 286.3752);
+	--secondary-foreground: oklch(0.2103 0.0059 285.8852);
+	--muted: oklch(0.9702 0 0);
+	--muted-foreground: oklch(0.446 0.03 256.802);
+	--accent: oklch(0.9702 0 0);
+	--accent-foreground: oklch(0.2046 0 0);
+	--destructive: oklch(0.583 0.2387 28.4765);
+	--destructive-foreground: oklch(0.9856 0.0278 98.054);
+	--border: oklch(0.9219 0 0);
+	--input: oklch(0.9219 0 0);
+	--ring: oklch(0.709 0 0);
+	--chart-1: oklch(0.8441 0.1425 165.2301);
+	--chart-2: oklch(0.7019 0.1577 160.4375);
+	--chart-3: oklch(0.6031 0.1344 160.9226);
+	--chart-4: oklch(0.5128 0.11 163.5649);
+	--chart-5: oklch(0.4336 0.0901 165.866);
+	--sidebar: oklch(0.9851 0 0);
+	--sidebar-foreground: oklch(0.1448 0 0);
+	--sidebar-primary: oklch(0.6031 0.1344 160.9226);
+	--sidebar-primary-foreground: oklch(0.9793 0.0207 166.1129);
+	--sidebar-accent: oklch(0.9702 0 0);
+	--sidebar-accent-foreground: oklch(0.2046 0 0);
+	--sidebar-border: oklch(0.9219 0 0);
+	--sidebar-ring: oklch(0.709 0 0);
+	--font-sans: Libre Baskerville, serif;
+	--font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+	--font-mono:
+		ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+		"Courier New", monospace;
+	--radius: 0.2rem;
+	--shadow-x: 0;
+	--shadow-y: 1px;
+	--shadow-blur: 3px;
+	--shadow-spread: 0px;
+	--shadow-opacity: 0.1;
+	--shadow-color: oklch(0 0 0);
+	--shadow-2xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+	--shadow-xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+	--shadow-sm:
+		0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+	--shadow: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+	--shadow-md:
+		0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 2px 4px -1px hsl(0 0% 0% / 0.1);
+	--shadow-lg:
+		0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 4px 6px -1px hsl(0 0% 0% / 0.1);
+	--shadow-xl:
+		0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 8px 10px -1px hsl(0 0% 0% / 0.1);
+	--shadow-2xl: 0 1px 3px 0px hsl(0 0% 0% / 0.25);
+	--tracking-normal: 0em;
+	--spacing: 0.25rem;
+}
+
+.dark {
+	--background: oklch(0.1448 0 0);
+	--foreground: oklch(0.9851 0 0);
+	--card: oklch(0.2046 0 0);
+	--card-foreground: oklch(0.9851 0 0);
+	--popover: oklch(0.2046 0 0);
+	--popover-foreground: oklch(0.9851 0 0);
+	--primary: oklch(0.4336 0.0901 165.866);
+	--primary-foreground: oklch(0.9793 0.0207 166.1129);
+	--secondary: oklch(0.2739 0.0055 286.0326);
+	--secondary-foreground: oklch(0.9851 0 0);
+	--muted: oklch(0.2686 0 0);
+	--muted-foreground: oklch(0.709 0 0);
+	--accent: oklch(0.2686 0 0);
+	--accent-foreground: oklch(0.9851 0 0);
+	--destructive: oklch(0.7022 0.1892 22.2279);
+	--destructive-foreground: oklch(0.9097 0.144 95.112);
+	--border: oklch(1 0 0);
+	--input: oklch(1 0 0);
+	--ring: oklch(0.5555 0 0);
+	--chart-1: oklch(0.8441 0.1425 165.2301);
+	--chart-2: oklch(0.7019 0.1577 160.4375);
+	--chart-3: oklch(0.6031 0.1344 160.9226);
+	--chart-4: oklch(0.5128 0.11 163.5649);
+	--chart-5: oklch(0.4336 0.0901 165.866);
+	--sidebar: oklch(0.2046 0 0);
+	--sidebar-foreground: oklch(0.9851 0 0);
+	--sidebar-primary: oklch(0.7019 0.1577 160.4375);
+	--sidebar-primary-foreground: oklch(0.2613 0.0501 173.0958);
+	--sidebar-accent: oklch(0.2686 0 0);
+	--sidebar-accent-foreground: oklch(0.9851 0 0);
+	--sidebar-border: oklch(1 0 0);
+	--sidebar-ring: oklch(0.5555 0 0);
+	--font-sans: Libre Baskerville, serif;
+	--font-serif: ui-serif, Georgia, Cambria, "Times New Roman", Times, serif;
+	--font-mono:
+		ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+		"Courier New", monospace;
+	--radius: 0.5rem;
+	--shadow-x: 0;
+	--shadow-y: 1px;
+	--shadow-blur: 3px;
+	--shadow-spread: 0px;
+	--shadow-opacity: 0.1;
+	--shadow-color: oklch(0 0 0);
+	--shadow-2xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+	--shadow-xs: 0 1px 3px 0px hsl(0 0% 0% / 0.05);
+	--shadow-sm:
+		0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+	--shadow: 0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 1px 2px -1px hsl(0 0% 0% / 0.1);
+	--shadow-md:
+		0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 2px 4px -1px hsl(0 0% 0% / 0.1);
+	--shadow-lg:
+		0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 4px 6px -1px hsl(0 0% 0% / 0.1);
+	--shadow-xl:
+		0 1px 3px 0px hsl(0 0% 0% / 0.1), 0 8px 10px -1px hsl(0 0% 0% / 0.1);
+	--shadow-2xl: 0 1px 3px 0px hsl(0 0% 0% / 0.25);
+}
+
+@layer base {
+	* {
+		@apply border-border outline-ring/50;
+	}
+	body {
+		@apply bg-background text-base text-foreground;
+	}
+	button:not(:disabled),
+	[role="button"]:not(:disabled) {
+		cursor: pointer;
+	}
+	html {
+		@apply font-sans;
+	}
+}
+
+.dark .astro-code,
+.dark .astro-code span {
+	/* biome-ignore lint/complexity/noImportantStyles: overrides Shiki inline styles */
+	color: var(--shiki-dark) !important;
+	/* biome-ignore lint/complexity/noImportantStyles: overrides Shiki inline styles */
+	background-color: var(--shiki-dark-bg) !important;
+}
+
+/* The only Arabic on English pages is the language switch label. Drawing it in the system Arabic
+   font saves the 162 KiB Noto Sans Arabic download on every English visit. */
+:root:lang(en) :lang(ar) {
+	font-family: system-ui, sans-serif;
+}
+
+/* Start GSAP-animated elements (and <main>, for the page transition) hidden so they don't flash before the script runs.
+   Only applies with JS on (.js is set in Layout.astro). Reduced motion still fades, so this applies there too. */
+.js main,
+.js [data-animate] {
+	visibility: hidden;
+}
+
+/* Split-text name: GSAP tweens --red from 100 to 0, so each letter starts red and blends into
+   the normal text color. The mixing happens in CSS because GSAP can't read oklch() theme colors,
+   and it follows the theme toggle automatically. */
+.split-red {
+	color: color-mix(in oklch, #ef4444 calc(var(--red, 0) * 1%), currentColor);
 }

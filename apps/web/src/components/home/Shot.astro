@@ -1,0 +1,27 @@
+---
+import { Image } from "astro:assets";
+import type { Shot } from "@/data/open-source";
+import type { Locale } from "@/i18n/config";
+
+interface Props {
+	shot: Shot;
+	locale: Locale;
+	priority?: boolean;
+}
+
+const { shot, locale, priority } = Astro.props;
+---
+
+<figure class="flex flex-col gap-2 sm:-mx-16">
+	<a href={shot.image.src} target="_blank" rel="noopener" class="overflow-hidden rounded-xl border bg-muted">
+		<Image
+			src={shot.image}
+			alt={shot.caption[locale]}
+			widths={[704, 1056, 1408]}
+			sizes="(min-width: 640px) 704px, 100vw"
+			loading={priority ? "eager" : "lazy"}
+			class="h-auto w-full"
+		/>
+	</a>
+	<figcaption class="text-center text-xs text-muted-foreground">{shot.caption[locale]}</figcaption>
+</figure>

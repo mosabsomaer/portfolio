@@ -1,0 +1,3087 @@
+{
+  "base": "http://localhost:4329",
+  "date": "2026-12-05T16:06:38.960Z",
+  "wait": 2000,
+  "pages": [
+    {
+      "path": "/en/",
+      "title": "Mosab Omaer",
+      "lang": "en",
+      "dir": "ltr",
+      "hasMain": true,
+      "headings": [
+        "h1 Mosab Omaer",
+        "h2 Exp",
+        "h3 Co-Founder at Binary Tech",
+        "h3 Software & AI Associate at Beyond The Innovation",
+        "h3 Head of Tech and Repair at Alqawqaa Clinic, Phonak Libya",
+        "h2 "
+      ],
+      "links": [
+        {
+          "text": "Mosab Omaer Software Engineer",
+          "name": null,
+          "href": "/en/"
+        },
+        {
+          "text": "العربية",
+          "name": null,
+          "href": "/ar/"
+        },
+        {
+          "text": "Binary Tech",
+          "name": null,
+          "href": "https://binary.ly"
+        },
+        {
+          "text": "Beyond The Innovation",
+          "name": null,
+          "href": "https://beyondtheinnovation.com"
+        },
+        {
+          "text": "Fulus",
+          "name": null,
+          "href": "https://fulus.ly"
+        },
+        {
+          "text": "Khazna",
+          "name": null,
+          "href": "https://khazna.ly"
+        },
+        {
+          "text": "",
+          "name": "GitHub",
+          "href": "https://github.com/mosabsomaer"
+        },
+        {
+          "text": "",
+          "name": "LinkedIn",
+          "href": "https://www.linkedin.com/in/mosab-omaer-763b18232"
+        },
+        {
+          "text": "Khazna 11 11 stars Logos for 24 Libyan banks, 15 payment met",
+          "name": null,
+          "href": "/en/projects/khazna/"
+        },
+        {
+          "text": "route-hints 1 1 stars Suggests the right page when a Next.js",
+          "name": null,
+          "href": "/en/projects/route-hints/"
+        },
+        {
+          "text": "Alqawqaa Studio Offline desktop app for recording and printi",
+          "name": null,
+          "href": "/en/projects/alqawqaa-studio/"
+        },
+        {
+          "text": "See it all on GitHub",
+          "name": null,
+          "href": "https://github.com/mosabsomaer"
+        },
+        {
+          "text": "Home",
+          "name": null,
+          "href": "/en/"
+        },
+        {
+          "text": "Khazna",
+          "name": null,
+          "href": "/en/projects/khazna/"
+        },
+        {
+          "text": "route-hints",
+          "name": null,
+          "href": "/en/projects/route-hints/"
+        },
+        {
+          "text": "Alqawqaa Studio",
+          "name": null,
+          "href": "/en/projects/alqawqaa-studio/"
+        }
+      ],
+      "images": [
+        {
+          "alt": "",
+          "src": "/_astro/avatar.Bo3_wxDq_1s0sHT.webp"
+        },
+        {
+          "alt": "",
+          "src": "/_astro/binary._27GOY01_Z1VX07g.svg"
+        },
+        {
+          "alt": "",
+          "src": "/_astro/bti.AGaMMUVA_Z1VX07g.svg"
+        },
+        {
+          "alt": "",
+          "src": "/_astro/phonak.BqW-QETp_25ht1T.webp"
+        }
+      ],
+      "inputs": [],
+      "media": [],
+      "hover": [
+        {
+          "title": "Toggle theme",
+          "html": "<button type=\"button\" class=\"group/button focus-visible:border-ring focus-visible:ring-ring/30 aria-invalid:border-destr"
+        }
+      ],
+      "nav": [
+        "Mosab Omaer Software Engineer -> /en/",
+        "العربية -> /ar/",
+        "Home -> /en/",
+        "Khazna -> /en/projects/khazna/",
+        "route-hints -> /en/projects/route-hints/",
+        "Alqawqaa Studio -> /en/projects/alqawqaa-studio/"
+      ],
+      "help": [
+        {
+          "text": "Book a call",
+          "href": null,
+          "in": "body"
+        }
+      ],
+      "labelInName": [],
+      "axe": {
+        "violations": [],
+        "needsReview": [
+          {
+            "rule": "color-contrast",
+            "impact": "serious",
+            "help": "Elements must meet minimum color contrast ratio thresholds",
+            "criteria": [
+              "1.4.3"
+            ],
+            "modes": [
+              "desktop-light"
+            ],
+            "nodes": [
+              {
+                "target": "#experience > .inline-block.overflow-hidden[data-animate=\"float\"] > div:nth-child(1)",
+                "html": "<div style=\"position: relative; display: inline-block; translate: none; rotate: none; scale: none; transform-origin: 50% 0%; transform: translate(0%, 64.078%) t",
+                "why": "  Element content is too short to determine if it is actual text content"
+              }
+            ]
+          }
+        ]
+      },
+      "keyboard": {
+        "stops": [
+          {
+            "n": 1,
+            "tag": "a",
+            "role": null,
+            "text": "Mosab Omaer Software Engineer",
+            "href": "/en/",
+            "rect": {
+              "x": 507,
+              "y": 23,
+              "w": 143,
+              "h": 39
+            },
+            "shot": "wcag-audit/shots/en-tab-001.png"
+          },
+          {
+            "n": 2,
+            "tag": "a",
+            "role": null,
+            "text": "العربية",
+            "href": "/ar/",
+            "rect": {
+              "x": 674,
+              "y": 27,
+              "w": 65,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/en-tab-002.png"
+          },
+          {
+            "n": 3,
+            "tag": "button",
+            "role": null,
+            "text": "Toggle theme",
+            "href": null,
+            "rect": {
+              "x": 739,
+              "y": 27,
+              "w": 32,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/en-tab-003.png"
+          },
+          {
+            "n": 4,
+            "tag": "a",
+            "role": null,
+            "text": "Binary Tech",
+            "href": "https://binary.ly",
+            "rect": {
+              "x": 376,
+              "y": 263,
+              "w": 113,
+              "h": 24
+            },
+            "shot": "wcag-audit/shots/en-tab-004.png"
+          },
+          {
+            "n": 5,
+            "tag": "a",
+            "role": null,
+            "text": "Beyond The Innovation",
+            "href": "https://beyondtheinnovation.com",
+            "rect": {
+              "x": 376,
+              "y": 327,
+              "w": 219,
+              "h": 24
+            },
+            "shot": "wcag-audit/shots/en-tab-005.png"
+          },
+          {
+            "n": 6,
+            "tag": "a",
+            "role": null,
+            "text": "Fulus",
+            "href": "https://fulus.ly",
+            "rect": {
+              "x": 445,
+              "y": 375,
+              "w": 51,
+              "h": 24
+            },
+            "shot": "wcag-audit/shots/en-tab-006.png"
+          },
+          {
+            "n": 7,
+            "tag": "a",
+            "role": null,
+            "text": "Khazna",
+            "href": "https://khazna.ly",
+            "rect": {
+              "x": 573,
+              "y": 407,
+              "w": 72,
+              "h": 24
+            },
+            "shot": "wcag-audit/shots/en-tab-007.png"
+          },
+          {
+            "n": 8,
+            "tag": "button",
+            "role": null,
+            "text": "Book a call",
+            "href": null,
+            "rect": {
+              "x": 376,
+              "y": 571,
+              "w": 104,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/en-tab-008.png"
+          },
+          {
+            "n": 9,
+            "tag": "button",
+            "role": null,
+            "text": "Copy my email",
+            "href": null,
+            "rect": {
+              "x": 488,
+              "y": 571,
+              "w": 132,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/en-tab-009.png"
+          },
+          {
+            "n": 10,
+            "tag": "a",
+            "role": null,
+            "text": "GitHub",
+            "href": "https://github.com/mosabsomaer",
+            "rect": {
+              "x": 627,
+              "y": 571,
+              "w": 32,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/en-tab-010.png"
+          },
+          {
+            "n": 11,
+            "tag": "a",
+            "role": null,
+            "text": "LinkedIn",
+            "href": "https://www.linkedin.com/in/mosab-omaer-763b18232",
+            "rect": {
+              "x": 667,
+              "y": 571,
+              "w": 32,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/en-tab-011.png"
+          },
+          {
+            "n": 12,
+            "tag": "a",
+            "role": null,
+            "text": "Khazna 11 11 stars Logos for 24 Libyan banks, 15 payment met",
+            "href": "/en/projects/khazna/",
+            "rect": {
+              "x": 376,
+              "y": 335,
+              "w": 258,
+              "h": 130
+            },
+            "shot": "wcag-audit/shots/en-tab-012.png"
+          },
+          {
+            "n": 13,
+            "tag": "a",
+            "role": null,
+            "text": "route-hints 1 1 stars Suggests the right page when a Next.js",
+            "href": "/en/projects/route-hints/",
+            "rect": {
+              "x": 646,
+              "y": 335,
+              "w": 258,
+              "h": 130
+            },
+            "shot": "wcag-audit/shots/en-tab-013.png"
+          },
+          {
+            "n": 14,
+            "tag": "a",
+            "role": null,
+            "text": "Alqawqaa Studio Offline desktop app for recording and printi",
+            "href": "/en/projects/alqawqaa-studio/",
+            "rect": {
+              "x": 376,
+              "y": 477,
+              "w": 258,
+              "h": 130
+            },
+            "shot": "wcag-audit/shots/en-tab-014.png"
+          },
+          {
+            "n": 15,
+            "tag": "a",
+            "role": null,
+            "text": "See it all on GitHub",
+            "href": "https://github.com/mosabsomaer",
+            "rect": {
+              "x": 646,
+              "y": 477,
+              "w": 258,
+              "h": 130
+            },
+            "shot": "wcag-audit/shots/en-tab-015.png"
+          },
+          {
+            "n": 16,
+            "tag": "a",
+            "role": null,
+            "text": "Home",
+            "href": "/en/",
+            "rect": {
+              "x": 376,
+              "y": 705,
+              "w": 42,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/en-tab-016.png"
+          },
+          {
+            "n": 17,
+            "tag": "a",
+            "role": null,
+            "text": "Khazna",
+            "href": "/en/projects/khazna/",
+            "rect": {
+              "x": 434,
+              "y": 705,
+              "w": 53,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/en-tab-017.png"
+          },
+          {
+            "n": 18,
+            "tag": "a",
+            "role": null,
+            "text": "route-hints",
+            "href": "/en/projects/route-hints/",
+            "rect": {
+              "x": 503,
+              "y": 705,
+              "w": 78,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/en-tab-018.png"
+          },
+          {
+            "n": 19,
+            "tag": "a",
+            "role": null,
+            "text": "Alqawqaa Studio",
+            "href": "/en/projects/alqawqaa-studio/",
+            "rect": {
+              "x": 597,
+              "y": 705,
+              "w": 119,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/en-tab-019.png"
+          }
+        ],
+        "invisible": [],
+        "obscured": [],
+        "trap": null,
+        "navigated": null,
+        "unreachable": [],
+        "skipLink": false,
+        "firstStop": "a \"Mosab Omaer Software Engineer\""
+      },
+      "targets": [
+        {
+          "tag": "a",
+          "text": "Home",
+          "size": "42x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "Khazna",
+          "size": "53x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "route-hints",
+          "size": "78x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "Alqawqaa Studio",
+          "size": "119x19",
+          "fails": false
+        }
+      ],
+      "reflow": {
+        "sideways": true,
+        "scrollWidth": 347,
+        "offenders": [
+          "<a href=\"https://www.linkedin.com/in/mosab-omaer-763b18232\" target=\"_blank\" rel=\"noopener\" class=\"group/button focus-vis"
+        ],
+        "textLength": 1830,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/en-320.png"
+      },
+      "zoom": {
+        "sideways": false,
+        "scrollWidth": 640,
+        "offenders": [],
+        "textLength": 1830,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/en-zoom200.png"
+      },
+      "orientation": {
+        "sideways": false,
+        "scrollWidth": 844,
+        "offenders": [],
+        "textLength": 1830,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/en-landscape.png"
+      },
+      "spacing": {
+        "clipped": [],
+        "shot": "wcag-audit/shots/en-spacing.png"
+      }
+    },
+    {
+      "path": "/ar/",
+      "title": "مصعب عمير",
+      "lang": "ar",
+      "dir": "rtl",
+      "hasMain": true,
+      "headings": [
+        "h1 مصعب عمير",
+        "h2 الخبرات",
+        "h3 شريك مؤسس في Binary Tech",
+        "h3 مطور برمجيات وذكاء اصطناعي في Beyond The Innovation",
+        "h3 رئيس قسم التقنية والصيانة في عيادة القوقعة، فوناك ليبيا",
+        "h2 "
+      ],
+      "links": [
+        {
+          "text": "مصعب عمير مهندس برمجيات",
+          "name": null,
+          "href": "/ar/"
+        },
+        {
+          "text": "English",
+          "name": null,
+          "href": "/en/"
+        },
+        {
+          "text": "Binary Tech",
+          "name": null,
+          "href": "https://binary.ly"
+        },
+        {
+          "text": "Beyond The Innovation",
+          "name": null,
+          "href": "https://beyondtheinnovation.com"
+        },
+        {
+          "text": "فلوس",
+          "name": null,
+          "href": "https://fulus.ly"
+        },
+        {
+          "text": "خزنة",
+          "name": null,
+          "href": "https://khazna.ly"
+        },
+        {
+          "text": "",
+          "name": "GitHub",
+          "href": "https://github.com/mosabsomaer"
+        },
+        {
+          "text": "",
+          "name": "LinkedIn",
+          "href": "https://www.linkedin.com/in/mosab-omaer-763b18232"
+        },
+        {
+          "text": "خزنة 11 11 نجمة شعارات 24 مصرفًا ليبيًا و15 وسيلة دفع و6 بوا",
+          "name": null,
+          "href": "/ar/projects/khazna/"
+        },
+        {
+          "text": "route-hints 1 1 نجمة يقترح الصفحة الصحيحة عندما يصل مستخدم N",
+          "name": null,
+          "href": "/ar/projects/route-hints/"
+        },
+        {
+          "text": "Alqawqaa Studio تطبيق مكتبي يعمل دون إنترنت لتسجيل فحوصات ال",
+          "name": null,
+          "href": "/ar/projects/alqawqaa-studio/"
+        },
+        {
+          "text": "شاهد الكل على GitHub",
+          "name": null,
+          "href": "https://github.com/mosabsomaer"
+        },
+        {
+          "text": "الرئيسية",
+          "name": null,
+          "href": "/ar/"
+        },
+        {
+          "text": "خزنة",
+          "name": null,
+          "href": "/ar/projects/khazna/"
+        },
+        {
+          "text": "route-hints",
+          "name": null,
+          "href": "/ar/projects/route-hints/"
+        },
+        {
+          "text": "Alqawqaa Studio",
+          "name": null,
+          "href": "/ar/projects/alqawqaa-studio/"
+        }
+      ],
+      "images": [
+        {
+          "alt": "",
+          "src": "/_astro/avatar.Bo3_wxDq_1s0sHT.webp"
+        },
+        {
+          "alt": "",
+          "src": "/_astro/binary._27GOY01_Z1VX07g.svg"
+        },
+        {
+          "alt": "",
+          "src": "/_astro/bti.AGaMMUVA_Z1VX07g.svg"
+        },
+        {
+          "alt": "",
+          "src": "/_astro/phonak.BqW-QETp_25ht1T.webp"
+        }
+      ],
+      "inputs": [],
+      "media": [],
+      "hover": [
+        {
+          "title": "تبديل المظهر",
+          "html": "<button type=\"button\" class=\"group/button focus-visible:border-ring focus-visible:ring-ring/30 aria-invalid:border-destr"
+        }
+      ],
+      "nav": [
+        "مصعب عمير مهندس برمجيات -> /ar/",
+        "English -> /en/",
+        "الرئيسية -> /ar/",
+        "خزنة -> /ar/projects/khazna/",
+        "route-hints -> /ar/projects/route-hints/",
+        "Alqawqaa Studio -> /ar/projects/alqawqaa-studio/"
+      ],
+      "help": [
+        {
+          "text": "احجز مكالمة",
+          "href": null,
+          "in": "body"
+        }
+      ],
+      "labelInName": [],
+      "axe": {
+        "violations": [],
+        "needsReview": []
+      },
+      "keyboard": {
+        "stops": [
+          {
+            "n": 1,
+            "tag": "a",
+            "role": null,
+            "text": "مصعب عمير مهندس برمجيات",
+            "href": "/ar/",
+            "rect": {
+              "x": 648,
+              "y": 23,
+              "w": 122,
+              "h": 39
+            },
+            "shot": "wcag-audit/shots/ar-tab-001.png"
+          },
+          {
+            "n": 2,
+            "tag": "a",
+            "role": null,
+            "text": "English",
+            "href": "/en/",
+            "rect": {
+              "x": 545,
+              "y": 27,
+              "w": 78,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/ar-tab-002.png"
+          },
+          {
+            "n": 3,
+            "tag": "button",
+            "role": null,
+            "text": "تبديل المظهر",
+            "href": null,
+            "rect": {
+              "x": 513,
+              "y": 27,
+              "w": 32,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/ar-tab-003.png"
+          },
+          {
+            "n": 4,
+            "tag": "a",
+            "role": null,
+            "text": "Binary Tech",
+            "href": "https://binary.ly",
+            "rect": {
+              "x": 414,
+              "y": 231,
+              "w": 113,
+              "h": 24
+            },
+            "shot": "wcag-audit/shots/ar-tab-004.png"
+          },
+          {
+            "n": 5,
+            "tag": "a",
+            "role": null,
+            "text": "Beyond The Innovation",
+            "href": "https://beyondtheinnovation.com",
+            "rect": {
+              "x": 482,
+              "y": 295,
+              "w": 219,
+              "h": 24
+            },
+            "shot": "wcag-audit/shots/ar-tab-005.png"
+          },
+          {
+            "n": 6,
+            "tag": "a",
+            "role": null,
+            "text": "فلوس",
+            "href": "https://fulus.ly",
+            "rect": {
+              "x": 791,
+              "y": 343,
+              "w": 50,
+              "h": 24
+            },
+            "shot": "wcag-audit/shots/ar-tab-006.png"
+          },
+          {
+            "n": 7,
+            "tag": "a",
+            "role": null,
+            "text": "خزنة",
+            "href": "https://khazna.ly",
+            "rect": {
+              "x": 732,
+              "y": 375,
+              "w": 35,
+              "h": 24
+            },
+            "shot": "wcag-audit/shots/ar-tab-007.png"
+          },
+          {
+            "n": 8,
+            "tag": "button",
+            "role": null,
+            "text": "احجز مكالمة",
+            "href": null,
+            "rect": {
+              "x": 805,
+              "y": 539,
+              "w": 99,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/ar-tab-008.png"
+          },
+          {
+            "n": 9,
+            "tag": "button",
+            "role": null,
+            "text": "انسخ بريدي",
+            "href": null,
+            "rect": {
+              "x": 701,
+              "y": 539,
+              "w": 96,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/ar-tab-009.png"
+          },
+          {
+            "n": 10,
+            "tag": "a",
+            "role": null,
+            "text": "GitHub",
+            "href": "https://github.com/mosabsomaer",
+            "rect": {
+              "x": 661,
+              "y": 539,
+              "w": 32,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/ar-tab-010.png"
+          },
+          {
+            "n": 11,
+            "tag": "a",
+            "role": null,
+            "text": "LinkedIn",
+            "href": "https://www.linkedin.com/in/mosab-omaer-763b18232",
+            "rect": {
+              "x": 621,
+              "y": 539,
+              "w": 32,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/ar-tab-011.png"
+          },
+          {
+            "n": 12,
+            "tag": "a",
+            "role": null,
+            "text": "خزنة 11 11 نجمة شعارات 24 مصرفًا ليبيًا و15 وسيلة دفع و6 بوا",
+            "href": "/ar/projects/khazna/",
+            "rect": {
+              "x": 646,
+              "y": 346,
+              "w": 258,
+              "h": 108
+            },
+            "shot": "wcag-audit/shots/ar-tab-012.png"
+          },
+          {
+            "n": 13,
+            "tag": "a",
+            "role": null,
+            "text": "route-hints 1 1 نجمة يقترح الصفحة الصحيحة عندما يصل مستخدم N",
+            "href": "/ar/projects/route-hints/",
+            "rect": {
+              "x": 376,
+              "y": 346,
+              "w": 258,
+              "h": 108
+            },
+            "shot": "wcag-audit/shots/ar-tab-013.png"
+          },
+          {
+            "n": 14,
+            "tag": "a",
+            "role": null,
+            "text": "Alqawqaa Studio تطبيق مكتبي يعمل دون إنترنت لتسجيل فحوصات ال",
+            "href": "/ar/projects/alqawqaa-studio/",
+            "rect": {
+              "x": 646,
+              "y": 466,
+              "w": 258,
+              "h": 108
+            },
+            "shot": "wcag-audit/shots/ar-tab-014.png"
+          },
+          {
+            "n": 15,
+            "tag": "a",
+            "role": null,
+            "text": "شاهد الكل على GitHub",
+            "href": "https://github.com/mosabsomaer",
+            "rect": {
+              "x": 376,
+              "y": 466,
+              "w": 258,
+              "h": 108
+            },
+            "shot": "wcag-audit/shots/ar-tab-015.png"
+          },
+          {
+            "n": 16,
+            "tag": "a",
+            "role": null,
+            "text": "الرئيسية",
+            "href": "/ar/",
+            "rect": {
+              "x": 856,
+              "y": 671,
+              "w": 48,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/ar-tab-016.png"
+          },
+          {
+            "n": 17,
+            "tag": "a",
+            "role": null,
+            "text": "خزنة",
+            "href": "/ar/projects/khazna/",
+            "rect": {
+              "x": 814,
+              "y": 671,
+              "w": 26,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/ar-tab-017.png"
+          },
+          {
+            "n": 18,
+            "tag": "a",
+            "role": null,
+            "text": "route-hints",
+            "href": "/ar/projects/route-hints/",
+            "rect": {
+              "x": 720,
+              "y": 671,
+              "w": 78,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/ar-tab-018.png"
+          },
+          {
+            "n": 19,
+            "tag": "a",
+            "role": null,
+            "text": "Alqawqaa Studio",
+            "href": "/ar/projects/alqawqaa-studio/",
+            "rect": {
+              "x": 585,
+              "y": 671,
+              "w": 119,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/ar-tab-019.png"
+          }
+        ],
+        "invisible": [],
+        "obscured": [],
+        "trap": null,
+        "navigated": null,
+        "unreachable": [],
+        "skipLink": false,
+        "firstStop": "a \"مصعب عمير مهندس برمجيات\""
+      },
+      "targets": [
+        {
+          "tag": "a",
+          "text": "الرئيسية",
+          "size": "48x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "خزنة",
+          "size": "26x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "route-hints",
+          "size": "78x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "Alqawqaa Studio",
+          "size": "119x19",
+          "fails": false
+        }
+      ],
+      "reflow": {
+        "sideways": false,
+        "scrollWidth": 320,
+        "offenders": [],
+        "textLength": 1709,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/ar-320.png"
+      },
+      "zoom": {
+        "sideways": false,
+        "scrollWidth": 640,
+        "offenders": [],
+        "textLength": 1709,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/ar-zoom200.png"
+      },
+      "orientation": {
+        "sideways": false,
+        "scrollWidth": 844,
+        "offenders": [],
+        "textLength": 1709,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/ar-landscape.png"
+      },
+      "spacing": {
+        "clipped": [],
+        "shot": "wcag-audit/shots/ar-spacing.png"
+      }
+    },
+    {
+      "path": "/en/projects/khazna/",
+      "title": "Khazna | Mosab Omaer",
+      "lang": "en",
+      "dir": "ltr",
+      "hasMain": true,
+      "headings": [
+        "h1 Khazna",
+        "h2 ",
+        "h2 ",
+        "h2 "
+      ],
+      "links": [
+        {
+          "text": "Mosab Omaer Software Engineer",
+          "name": null,
+          "href": "/en/"
+        },
+        {
+          "text": "العربية",
+          "name": null,
+          "href": "/ar/projects/khazna/"
+        },
+        {
+          "text": "Home",
+          "name": null,
+          "href": "/en/"
+        },
+        {
+          "text": "Visit site",
+          "name": null,
+          "href": "https://khazna.ly"
+        },
+        {
+          "text": "Source code",
+          "name": null,
+          "href": "https://github.com/mosabsomaer/Khazna"
+        },
+        {
+          "text": "",
+          "name": null,
+          "href": "/_astro/cover.DvNy6G7W.png"
+        },
+        {
+          "text": "",
+          "name": null,
+          "href": "/_astro/logos.Cax_W20M.png"
+        },
+        {
+          "text": "",
+          "name": null,
+          "href": "/_astro/logo-detail.DjKTIWf8.png"
+        },
+        {
+          "text": "",
+          "name": null,
+          "href": "/_astro/app-ui.DMc20A3S.png"
+        },
+        {
+          "text": "Home",
+          "name": null,
+          "href": "/en/"
+        },
+        {
+          "text": "Khazna",
+          "name": null,
+          "href": "/en/projects/khazna/"
+        },
+        {
+          "text": "route-hints",
+          "name": null,
+          "href": "/en/projects/route-hints/"
+        },
+        {
+          "text": "Alqawqaa Studio",
+          "name": null,
+          "href": "/en/projects/alqawqaa-studio/"
+        }
+      ],
+      "images": [
+        {
+          "alt": "",
+          "src": "/_astro/avatar.Bo3_wxDq_1s0sHT.webp"
+        },
+        {
+          "alt": "Khazna launch artwork",
+          "src": "/_astro/cover.DvNy6G7W_Z3gYKt.webp"
+        },
+        {
+          "alt": "The logo library, filtered by banks, payment methods and gateways.",
+          "src": "/_astro/logos.Cax_W20M_Z1uUOhG.webp"
+        },
+        {
+          "alt": "Each logo opens with its brand colours and SVG, PNG and WebP downloads.",
+          "src": "/_astro/logo-detail.DjKTIWf8_1fhBY3.webp"
+        },
+        {
+          "alt": "The App UI gallery of real Libyan banking apps.",
+          "src": "/_astro/app-ui.DMc20A3S_Z1WNtpq.webp"
+        }
+      ],
+      "inputs": [],
+      "media": [],
+      "hover": [
+        {
+          "title": "Toggle theme",
+          "html": "<button type=\"button\" class=\"group/button focus-visible:border-ring focus-visible:ring-ring/30 aria-invalid:border-destr"
+        }
+      ],
+      "nav": [
+        "Mosab Omaer Software Engineer -> /en/",
+        "العربية -> /ar/projects/khazna/",
+        "Home -> /en/",
+        "Khazna -> /en/projects/khazna/",
+        "route-hints -> /en/projects/route-hints/",
+        "Alqawqaa Studio -> /en/projects/alqawqaa-studio/"
+      ],
+      "help": [],
+      "labelInName": [],
+      "axe": {
+        "violations": [],
+        "needsReview": [
+          {
+            "rule": "aria-prohibited-attr",
+            "impact": "serious",
+            "help": "Elements must only use permitted ARIA attributes",
+            "criteria": [
+              "4.1.2"
+            ],
+            "modes": [
+              "phone-light",
+              "phone-dark",
+              "desktop-light"
+            ],
+            "nodes": [
+              {
+                "target": "span[aria-label=\"11 stars\"]",
+                "html": "<span class=\"flex items-center gap-1\" aria-label=\"11 stars\">",
+                "why": "  aria-label attribute is not well supported on \"span\" elements with no valid role attribute."
+              }
+            ]
+          }
+        ]
+      },
+      "keyboard": {
+        "stops": [
+          {
+            "n": 1,
+            "tag": "a",
+            "role": null,
+            "text": "Mosab Omaer Software Engineer",
+            "href": "/en/",
+            "rect": {
+              "x": 507,
+              "y": 23,
+              "w": 143,
+              "h": 39
+            },
+            "shot": "wcag-audit/shots/en-projects-khazna-tab-001.png"
+          },
+          {
+            "n": 2,
+            "tag": "a",
+            "role": null,
+            "text": "العربية",
+            "href": "/ar/projects/khazna/",
+            "rect": {
+              "x": 674,
+              "y": 27,
+              "w": 65,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/en-projects-khazna-tab-002.png"
+          },
+          {
+            "n": 3,
+            "tag": "button",
+            "role": null,
+            "text": "Toggle theme",
+            "href": null,
+            "rect": {
+              "x": 739,
+              "y": 27,
+              "w": 32,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/en-projects-khazna-tab-003.png"
+          },
+          {
+            "n": 4,
+            "tag": "a",
+            "role": null,
+            "text": "Home",
+            "href": "/en/",
+            "rect": {
+              "x": 376,
+              "y": 133,
+              "w": 64,
+              "h": 23
+            },
+            "shot": "wcag-audit/shots/en-projects-khazna-tab-004.png"
+          },
+          {
+            "n": 5,
+            "tag": "a",
+            "role": null,
+            "text": "Visit site",
+            "href": "https://khazna.ly",
+            "rect": {
+              "x": 376,
+              "y": 450,
+              "w": 87,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/en-projects-khazna-tab-005.png"
+          },
+          {
+            "n": 6,
+            "tag": "a",
+            "role": null,
+            "text": "Source code",
+            "href": "https://github.com/mosabsomaer/Khazna",
+            "rect": {
+              "x": 471,
+              "y": 450,
+              "w": 137,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/en-projects-khazna-tab-006.png"
+          },
+          {
+            "n": 7,
+            "tag": "a",
+            "role": null,
+            "text": "",
+            "href": "/_astro/cover.DvNy6G7W.png",
+            "rect": {
+              "x": 312,
+              "y": 472,
+              "w": 656,
+              "h": 329
+            },
+            "shot": "wcag-audit/shots/en-projects-khazna-tab-007.png"
+          },
+          {
+            "n": 8,
+            "tag": "a",
+            "role": null,
+            "text": "",
+            "href": "/_astro/logos.Cax_W20M.png",
+            "rect": {
+              "x": 312,
+              "y": 195,
+              "w": 656,
+              "h": 411
+            },
+            "shot": "wcag-audit/shots/en-projects-khazna-tab-008.png"
+          },
+          {
+            "n": 9,
+            "tag": "a",
+            "role": null,
+            "text": "",
+            "href": "/_astro/logo-detail.DjKTIWf8.png",
+            "rect": {
+              "x": 312,
+              "y": 391,
+              "w": 656,
+              "h": 411
+            },
+            "shot": "wcag-audit/shots/en-projects-khazna-tab-009.png"
+          },
+          {
+            "n": 10,
+            "tag": "a",
+            "role": null,
+            "text": "",
+            "href": "/_astro/app-ui.DMc20A3S.png",
+            "rect": {
+              "x": 312,
+              "y": 194,
+              "w": 656,
+              "h": 411
+            },
+            "shot": "wcag-audit/shots/en-projects-khazna-tab-010.png"
+          },
+          {
+            "n": 11,
+            "tag": "a",
+            "role": null,
+            "text": "Home",
+            "href": "/en/",
+            "rect": {
+              "x": 376,
+              "y": 744,
+              "w": 42,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/en-projects-khazna-tab-011.png"
+          },
+          {
+            "n": 12,
+            "tag": "a",
+            "role": null,
+            "text": "Khazna",
+            "href": "/en/projects/khazna/",
+            "rect": {
+              "x": 434,
+              "y": 744,
+              "w": 53,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/en-projects-khazna-tab-012.png"
+          },
+          {
+            "n": 13,
+            "tag": "a",
+            "role": null,
+            "text": "route-hints",
+            "href": "/en/projects/route-hints/",
+            "rect": {
+              "x": 503,
+              "y": 744,
+              "w": 78,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/en-projects-khazna-tab-013.png"
+          },
+          {
+            "n": 14,
+            "tag": "a",
+            "role": null,
+            "text": "Alqawqaa Studio",
+            "href": "/en/projects/alqawqaa-studio/",
+            "rect": {
+              "x": 597,
+              "y": 744,
+              "w": 119,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/en-projects-khazna-tab-014.png"
+          }
+        ],
+        "invisible": [],
+        "obscured": [],
+        "trap": null,
+        "navigated": null,
+        "unreachable": [],
+        "skipLink": false,
+        "firstStop": "a \"Mosab Omaer Software Engineer\""
+      },
+      "targets": [
+        {
+          "tag": "a",
+          "text": "Home",
+          "size": "64x23",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "Home",
+          "size": "42x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "Khazna",
+          "size": "53x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "route-hints",
+          "size": "78x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "Alqawqaa Studio",
+          "size": "119x19",
+          "fails": false
+        }
+      ],
+      "reflow": {
+        "sideways": false,
+        "scrollWidth": 320,
+        "offenders": [],
+        "textLength": 960,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/en-projects-khazna-320.png"
+      },
+      "zoom": {
+        "sideways": true,
+        "scrollWidth": 648,
+        "offenders": [
+          "<figure class=\"flex flex-col gap-2 sm:-mx-16\"><a href=\"/_astro/cover.DvNy6G7W.png\" target=\"_blank\" class=\"overflow-hidde",
+          "<figure class=\"flex flex-col gap-2 sm:-mx-16\"><a href=\"/_astro/logos.Cax_W20M.png\" target=\"_blank\" class=\"overflow-hidde",
+          "<figure class=\"flex flex-col gap-2 sm:-mx-16\"><a href=\"/_astro/logo-detail.DjKTIWf8.png\" target=\"_blank\" class=\"overflow",
+          "<figure class=\"flex flex-col gap-2 sm:-mx-16\"><a href=\"/_astro/app-ui.DMc20A3S.png\" target=\"_blank\" class=\"overflow-hidd"
+        ],
+        "textLength": 960,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/en-projects-khazna-zoom200.png"
+      },
+      "orientation": {
+        "sideways": false,
+        "scrollWidth": 844,
+        "offenders": [],
+        "textLength": 960,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/en-projects-khazna-landscape.png"
+      },
+      "spacing": {
+        "clipped": [],
+        "shot": "wcag-audit/shots/en-projects-khazna-spacing.png"
+      }
+    },
+    {
+      "path": "/ar/projects/khazna/",
+      "title": "خزنة | مصعب عمير",
+      "lang": "ar",
+      "dir": "rtl",
+      "hasMain": true,
+      "headings": [
+        "h1 خزنة",
+        "h2 ",
+        "h2 ",
+        "h2 "
+      ],
+      "links": [
+        {
+          "text": "مصعب عمير مهندس برمجيات",
+          "name": null,
+          "href": "/ar/"
+        },
+        {
+          "text": "English",
+          "name": null,
+          "href": "/en/projects/khazna/"
+        },
+        {
+          "text": "الرئيسية",
+          "name": null,
+          "href": "/ar/"
+        },
+        {
+          "text": "زيارة الموقع",
+          "name": null,
+          "href": "https://khazna.ly"
+        },
+        {
+          "text": "الشيفرة المصدرية",
+          "name": null,
+          "href": "https://github.com/mosabsomaer/Khazna"
+        },
+        {
+          "text": "",
+          "name": null,
+          "href": "/_astro/cover.DvNy6G7W.png"
+        },
+        {
+          "text": "",
+          "name": null,
+          "href": "/_astro/logos.Cax_W20M.png"
+        },
+        {
+          "text": "",
+          "name": null,
+          "href": "/_astro/logo-detail.DjKTIWf8.png"
+        },
+        {
+          "text": "",
+          "name": null,
+          "href": "/_astro/app-ui.DMc20A3S.png"
+        },
+        {
+          "text": "الرئيسية",
+          "name": null,
+          "href": "/ar/"
+        },
+        {
+          "text": "خزنة",
+          "name": null,
+          "href": "/ar/projects/khazna/"
+        },
+        {
+          "text": "route-hints",
+          "name": null,
+          "href": "/ar/projects/route-hints/"
+        },
+        {
+          "text": "Alqawqaa Studio",
+          "name": null,
+          "href": "/ar/projects/alqawqaa-studio/"
+        }
+      ],
+      "images": [
+        {
+          "alt": "",
+          "src": "/_astro/avatar.Bo3_wxDq_1s0sHT.webp"
+        },
+        {
+          "alt": "صورة إطلاق خزنة",
+          "src": "/_astro/cover.DvNy6G7W_Z3gYKt.webp"
+        },
+        {
+          "alt": "مكتبة الشعارات، مصنفة حسب المصارف ووسائل وبوابات الدفع.",
+          "src": "/_astro/logos.Cax_W20M_Z1uUOhG.webp"
+        },
+        {
+          "alt": "يفتح كل شعار بألوان هويته وروابط تنزيله بصيغ SVG وPNG وWebP.",
+          "src": "/_astro/logo-detail.DjKTIWf8_1fhBY3.webp"
+        },
+        {
+          "alt": "معرض واجهات تطبيقات المصارف الليبية الحقيقية.",
+          "src": "/_astro/app-ui.DMc20A3S_Z1WNtpq.webp"
+        }
+      ],
+      "inputs": [],
+      "media": [],
+      "hover": [
+        {
+          "title": "تبديل المظهر",
+          "html": "<button type=\"button\" class=\"group/button focus-visible:border-ring focus-visible:ring-ring/30 aria-invalid:border-destr"
+        }
+      ],
+      "nav": [
+        "مصعب عمير مهندس برمجيات -> /ar/",
+        "English -> /en/projects/khazna/",
+        "الرئيسية -> /ar/",
+        "خزنة -> /ar/projects/khazna/",
+        "route-hints -> /ar/projects/route-hints/",
+        "Alqawqaa Studio -> /ar/projects/alqawqaa-studio/"
+      ],
+      "help": [],
+      "labelInName": [],
+      "axe": {
+        "violations": [],
+        "needsReview": [
+          {
+            "rule": "aria-prohibited-attr",
+            "impact": "serious",
+            "help": "Elements must only use permitted ARIA attributes",
+            "criteria": [
+              "4.1.2"
+            ],
+            "modes": [
+              "phone-light",
+              "phone-dark",
+              "desktop-light"
+            ],
+            "nodes": [
+              {
+                "target": "span[aria-label=\"11 نجمة\"]",
+                "html": "<span class=\"flex items-center gap-1\" aria-label=\"11 نجمة\">",
+                "why": "  aria-label attribute is not well supported on \"span\" elements with no valid role attribute."
+              }
+            ]
+          }
+        ]
+      },
+      "keyboard": {
+        "stops": [
+          {
+            "n": 1,
+            "tag": "a",
+            "role": null,
+            "text": "مصعب عمير مهندس برمجيات",
+            "href": "/ar/",
+            "rect": {
+              "x": 648,
+              "y": 23,
+              "w": 122,
+              "h": 39
+            },
+            "shot": "wcag-audit/shots/ar-projects-khazna-tab-001.png"
+          },
+          {
+            "n": 2,
+            "tag": "a",
+            "role": null,
+            "text": "English",
+            "href": "/en/projects/khazna/",
+            "rect": {
+              "x": 545,
+              "y": 27,
+              "w": 78,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/ar-projects-khazna-tab-002.png"
+          },
+          {
+            "n": 3,
+            "tag": "button",
+            "role": null,
+            "text": "تبديل المظهر",
+            "href": null,
+            "rect": {
+              "x": 513,
+              "y": 27,
+              "w": 32,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/ar-projects-khazna-tab-003.png"
+          },
+          {
+            "n": 4,
+            "tag": "a",
+            "role": null,
+            "text": "الرئيسية",
+            "href": "/ar/",
+            "rect": {
+              "x": 834,
+              "y": 133,
+              "w": 70,
+              "h": 23
+            },
+            "shot": "wcag-audit/shots/ar-projects-khazna-tab-004.png"
+          },
+          {
+            "n": 5,
+            "tag": "a",
+            "role": null,
+            "text": "زيارة الموقع",
+            "href": "https://khazna.ly",
+            "rect": {
+              "x": 809,
+              "y": 418,
+              "w": 95,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/ar-projects-khazna-tab-005.png"
+          },
+          {
+            "n": 6,
+            "tag": "a",
+            "role": null,
+            "text": "الشيفرة المصدرية",
+            "href": "https://github.com/mosabsomaer/Khazna",
+            "rect": {
+              "x": 648,
+              "y": 418,
+              "w": 153,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/ar-projects-khazna-tab-006.png"
+          },
+          {
+            "n": 7,
+            "tag": "a",
+            "role": null,
+            "text": "",
+            "href": "/_astro/cover.DvNy6G7W.png",
+            "rect": {
+              "x": 312,
+              "y": 472,
+              "w": 656,
+              "h": 329
+            },
+            "shot": "wcag-audit/shots/ar-projects-khazna-tab-007.png"
+          },
+          {
+            "n": 8,
+            "tag": "a",
+            "role": null,
+            "text": "",
+            "href": "/_astro/logos.Cax_W20M.png",
+            "rect": {
+              "x": 312,
+              "y": 195,
+              "w": 656,
+              "h": 411
+            },
+            "shot": "wcag-audit/shots/ar-projects-khazna-tab-008.png"
+          },
+          {
+            "n": 9,
+            "tag": "a",
+            "role": null,
+            "text": "",
+            "href": "/_astro/logo-detail.DjKTIWf8.png",
+            "rect": {
+              "x": 312,
+              "y": 391,
+              "w": 656,
+              "h": 411
+            },
+            "shot": "wcag-audit/shots/ar-projects-khazna-tab-009.png"
+          },
+          {
+            "n": 10,
+            "tag": "a",
+            "role": null,
+            "text": "",
+            "href": "/_astro/app-ui.DMc20A3S.png",
+            "rect": {
+              "x": 312,
+              "y": 194,
+              "w": 656,
+              "h": 411
+            },
+            "shot": "wcag-audit/shots/ar-projects-khazna-tab-010.png"
+          },
+          {
+            "n": 11,
+            "tag": "a",
+            "role": null,
+            "text": "الرئيسية",
+            "href": "/ar/",
+            "rect": {
+              "x": 856,
+              "y": 744,
+              "w": 48,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/ar-projects-khazna-tab-011.png"
+          },
+          {
+            "n": 12,
+            "tag": "a",
+            "role": null,
+            "text": "خزنة",
+            "href": "/ar/projects/khazna/",
+            "rect": {
+              "x": 814,
+              "y": 744,
+              "w": 26,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/ar-projects-khazna-tab-012.png"
+          },
+          {
+            "n": 13,
+            "tag": "a",
+            "role": null,
+            "text": "route-hints",
+            "href": "/ar/projects/route-hints/",
+            "rect": {
+              "x": 720,
+              "y": 744,
+              "w": 78,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/ar-projects-khazna-tab-013.png"
+          },
+          {
+            "n": 14,
+            "tag": "a",
+            "role": null,
+            "text": "Alqawqaa Studio",
+            "href": "/ar/projects/alqawqaa-studio/",
+            "rect": {
+              "x": 585,
+              "y": 744,
+              "w": 119,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/ar-projects-khazna-tab-014.png"
+          }
+        ],
+        "invisible": [],
+        "obscured": [],
+        "trap": null,
+        "navigated": null,
+        "unreachable": [],
+        "skipLink": false,
+        "firstStop": "a \"مصعب عمير مهندس برمجيات\""
+      },
+      "targets": [
+        {
+          "tag": "a",
+          "text": "الرئيسية",
+          "size": "70x23",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "الرئيسية",
+          "size": "48x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "خزنة",
+          "size": "26x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "route-hints",
+          "size": "78x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "Alqawqaa Studio",
+          "size": "119x19",
+          "fails": false
+        }
+      ],
+      "reflow": {
+        "sideways": false,
+        "scrollWidth": 320,
+        "offenders": [],
+        "textLength": 863,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/ar-projects-khazna-320.png"
+      },
+      "zoom": {
+        "sideways": true,
+        "scrollWidth": 648,
+        "offenders": [
+          "<figure class=\"flex flex-col gap-2 sm:-mx-16\"><a href=\"/_astro/cover.DvNy6G7W.png\" target=\"_blank\" class=\"overflow-hidde",
+          "<figure class=\"flex flex-col gap-2 sm:-mx-16\"><a href=\"/_astro/logos.Cax_W20M.png\" target=\"_blank\" class=\"overflow-hidde",
+          "<figure class=\"flex flex-col gap-2 sm:-mx-16\"><a href=\"/_astro/logo-detail.DjKTIWf8.png\" target=\"_blank\" class=\"overflow",
+          "<figure class=\"flex flex-col gap-2 sm:-mx-16\"><a href=\"/_astro/app-ui.DMc20A3S.png\" target=\"_blank\" class=\"overflow-hidd"
+        ],
+        "textLength": 863,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/ar-projects-khazna-zoom200.png"
+      },
+      "orientation": {
+        "sideways": false,
+        "scrollWidth": 844,
+        "offenders": [],
+        "textLength": 863,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/ar-projects-khazna-landscape.png"
+      },
+      "spacing": {
+        "clipped": [],
+        "shot": "wcag-audit/shots/ar-projects-khazna-spacing.png"
+      }
+    },
+    {
+      "path": "/en/projects/alqawqaa-studio/",
+      "title": "Alqawqaa Studio | Mosab Omaer",
+      "lang": "en",
+      "dir": "ltr",
+      "hasMain": true,
+      "headings": [
+        "h1 Alqawqaa Studio",
+        "h2 ",
+        "h2 "
+      ],
+      "links": [
+        {
+          "text": "Mosab Omaer Software Engineer",
+          "name": null,
+          "href": "/en/"
+        },
+        {
+          "text": "العربية",
+          "name": null,
+          "href": "/ar/projects/alqawqaa-studio/"
+        },
+        {
+          "text": "Home",
+          "name": null,
+          "href": "/en/"
+        },
+        {
+          "text": "Source code",
+          "name": null,
+          "href": "https://github.com/mosabsomaer/alqawqaa-studio"
+        },
+        {
+          "text": "",
+          "name": null,
+          "href": "/_astro/form.BXyI_6-0.png"
+        },
+        {
+          "text": "Home",
+          "name": null,
+          "href": "/en/"
+        },
+        {
+          "text": "Khazna",
+          "name": null,
+          "href": "/en/projects/khazna/"
+        },
+        {
+          "text": "route-hints",
+          "name": null,
+          "href": "/en/projects/route-hints/"
+        },
+        {
+          "text": "Alqawqaa Studio",
+          "name": null,
+          "href": "/en/projects/alqawqaa-studio/"
+        }
+      ],
+      "images": [
+        {
+          "alt": "",
+          "src": "/_astro/avatar.Bo3_wxDq_1s0sHT.webp"
+        },
+        {
+          "alt": "The hearing test form, laid out to match the clinic's paper A4 sheet.",
+          "src": "/_astro/form.BXyI_6-0_Z2jG2kk.webp"
+        }
+      ],
+      "inputs": [],
+      "media": [],
+      "hover": [
+        {
+          "title": "Toggle theme",
+          "html": "<button type=\"button\" class=\"group/button focus-visible:border-ring focus-visible:ring-ring/30 aria-invalid:border-destr"
+        }
+      ],
+      "nav": [
+        "Mosab Omaer Software Engineer -> /en/",
+        "العربية -> /ar/projects/alqawqaa-studio/",
+        "Home -> /en/",
+        "Khazna -> /en/projects/khazna/",
+        "route-hints -> /en/projects/route-hints/",
+        "Alqawqaa Studio -> /en/projects/alqawqaa-studio/"
+      ],
+      "help": [],
+      "labelInName": [],
+      "axe": {
+        "violations": [],
+        "needsReview": []
+      },
+      "keyboard": {
+        "stops": [
+          {
+            "n": 1,
+            "tag": "a",
+            "role": null,
+            "text": "Mosab Omaer Software Engineer",
+            "href": "/en/",
+            "rect": {
+              "x": 507,
+              "y": 23,
+              "w": 143,
+              "h": 39
+            },
+            "shot": "wcag-audit/shots/en-projects-alqawqaa-studio-tab-001.png"
+          },
+          {
+            "n": 2,
+            "tag": "a",
+            "role": null,
+            "text": "العربية",
+            "href": "/ar/projects/alqawqaa-studio/",
+            "rect": {
+              "x": 674,
+              "y": 27,
+              "w": 65,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/en-projects-alqawqaa-studio-tab-002.png"
+          },
+          {
+            "n": 3,
+            "tag": "button",
+            "role": null,
+            "text": "Toggle theme",
+            "href": null,
+            "rect": {
+              "x": 739,
+              "y": 27,
+              "w": 32,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/en-projects-alqawqaa-studio-tab-003.png"
+          },
+          {
+            "n": 4,
+            "tag": "a",
+            "role": null,
+            "text": "Home",
+            "href": "/en/",
+            "rect": {
+              "x": 376,
+              "y": 133,
+              "w": 64,
+              "h": 23
+            },
+            "shot": "wcag-audit/shots/en-projects-alqawqaa-studio-tab-004.png"
+          },
+          {
+            "n": 5,
+            "tag": "a",
+            "role": null,
+            "text": "Source code",
+            "href": "https://github.com/mosabsomaer/alqawqaa-studio",
+            "rect": {
+              "x": 376,
+              "y": 450,
+              "w": 137,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/en-projects-alqawqaa-studio-tab-005.png"
+          },
+          {
+            "n": 6,
+            "tag": "a",
+            "role": null,
+            "text": "",
+            "href": "/_astro/form.BXyI_6-0.png",
+            "rect": {
+              "x": 312,
+              "y": 72,
+              "w": 656,
+              "h": 728
+            },
+            "shot": "wcag-audit/shots/en-projects-alqawqaa-studio-tab-006.png"
+          },
+          {
+            "n": 7,
+            "tag": "a",
+            "role": null,
+            "text": "Home",
+            "href": "/en/",
+            "rect": {
+              "x": 376,
+              "y": 654,
+              "w": 42,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/en-projects-alqawqaa-studio-tab-007.png"
+          },
+          {
+            "n": 8,
+            "tag": "a",
+            "role": null,
+            "text": "Khazna",
+            "href": "/en/projects/khazna/",
+            "rect": {
+              "x": 434,
+              "y": 654,
+              "w": 53,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/en-projects-alqawqaa-studio-tab-008.png"
+          },
+          {
+            "n": 9,
+            "tag": "a",
+            "role": null,
+            "text": "route-hints",
+            "href": "/en/projects/route-hints/",
+            "rect": {
+              "x": 503,
+              "y": 654,
+              "w": 78,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/en-projects-alqawqaa-studio-tab-009.png"
+          },
+          {
+            "n": 10,
+            "tag": "a",
+            "role": null,
+            "text": "Alqawqaa Studio",
+            "href": "/en/projects/alqawqaa-studio/",
+            "rect": {
+              "x": 597,
+              "y": 654,
+              "w": 119,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/en-projects-alqawqaa-studio-tab-010.png"
+          }
+        ],
+        "invisible": [],
+        "obscured": [],
+        "trap": null,
+        "navigated": null,
+        "unreachable": [],
+        "skipLink": false,
+        "firstStop": "a \"Mosab Omaer Software Engineer\""
+      },
+      "targets": [
+        {
+          "tag": "a",
+          "text": "Home",
+          "size": "64x23",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "Home",
+          "size": "42x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "Khazna",
+          "size": "53x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "route-hints",
+          "size": "78x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "Alqawqaa Studio",
+          "size": "119x19",
+          "fails": false
+        }
+      ],
+      "reflow": {
+        "sideways": false,
+        "scrollWidth": 320,
+        "offenders": [],
+        "textLength": 648,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/en-projects-alqawqaa-studio-320.png"
+      },
+      "zoom": {
+        "sideways": true,
+        "scrollWidth": 648,
+        "offenders": [
+          "<figure class=\"flex flex-col gap-2 sm:-mx-16\"><a href=\"/_astro/form.BXyI_6-0.png\" target=\"_blank\" class=\"overflow-hidden"
+        ],
+        "textLength": 648,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/en-projects-alqawqaa-studio-zoom200.png"
+      },
+      "orientation": {
+        "sideways": false,
+        "scrollWidth": 844,
+        "offenders": [],
+        "textLength": 648,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/en-projects-alqawqaa-studio-landscape.png"
+      },
+      "spacing": {
+        "clipped": [],
+        "shot": "wcag-audit/shots/en-projects-alqawqaa-studio-spacing.png"
+      }
+    },
+    {
+      "path": "/ar/projects/alqawqaa-studio/",
+      "title": "Alqawqaa Studio | مصعب عمير",
+      "lang": "ar",
+      "dir": "rtl",
+      "hasMain": true,
+      "headings": [
+        "h1 Alqawqaa Studio",
+        "h2 ",
+        "h2 "
+      ],
+      "links": [
+        {
+          "text": "مصعب عمير مهندس برمجيات",
+          "name": null,
+          "href": "/ar/"
+        },
+        {
+          "text": "English",
+          "name": null,
+          "href": "/en/projects/alqawqaa-studio/"
+        },
+        {
+          "text": "الرئيسية",
+          "name": null,
+          "href": "/ar/"
+        },
+        {
+          "text": "الشيفرة المصدرية",
+          "name": null,
+          "href": "https://github.com/mosabsomaer/alqawqaa-studio"
+        },
+        {
+          "text": "",
+          "name": null,
+          "href": "/_astro/form.BXyI_6-0.png"
+        },
+        {
+          "text": "الرئيسية",
+          "name": null,
+          "href": "/ar/"
+        },
+        {
+          "text": "خزنة",
+          "name": null,
+          "href": "/ar/projects/khazna/"
+        },
+        {
+          "text": "route-hints",
+          "name": null,
+          "href": "/ar/projects/route-hints/"
+        },
+        {
+          "text": "Alqawqaa Studio",
+          "name": null,
+          "href": "/ar/projects/alqawqaa-studio/"
+        }
+      ],
+      "images": [
+        {
+          "alt": "",
+          "src": "/_astro/avatar.Bo3_wxDq_1s0sHT.webp"
+        },
+        {
+          "alt": "نموذج فحص السمع، بتخطيط يطابق ورقة A4 المستخدمة في العيادة.",
+          "src": "/_astro/form.BXyI_6-0_Z2jG2kk.webp"
+        }
+      ],
+      "inputs": [],
+      "media": [],
+      "hover": [
+        {
+          "title": "تبديل المظهر",
+          "html": "<button type=\"button\" class=\"group/button focus-visible:border-ring focus-visible:ring-ring/30 aria-invalid:border-destr"
+        }
+      ],
+      "nav": [
+        "مصعب عمير مهندس برمجيات -> /ar/",
+        "English -> /en/projects/alqawqaa-studio/",
+        "الرئيسية -> /ar/",
+        "خزنة -> /ar/projects/khazna/",
+        "route-hints -> /ar/projects/route-hints/",
+        "Alqawqaa Studio -> /ar/projects/alqawqaa-studio/"
+      ],
+      "help": [],
+      "labelInName": [],
+      "axe": {
+        "violations": [],
+        "needsReview": []
+      },
+      "keyboard": {
+        "stops": [
+          {
+            "n": 1,
+            "tag": "a",
+            "role": null,
+            "text": "مصعب عمير مهندس برمجيات",
+            "href": "/ar/",
+            "rect": {
+              "x": 648,
+              "y": 23,
+              "w": 122,
+              "h": 39
+            },
+            "shot": "wcag-audit/shots/ar-projects-alqawqaa-studio-tab-001.png"
+          },
+          {
+            "n": 2,
+            "tag": "a",
+            "role": null,
+            "text": "English",
+            "href": "/en/projects/alqawqaa-studio/",
+            "rect": {
+              "x": 545,
+              "y": 27,
+              "w": 78,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/ar-projects-alqawqaa-studio-tab-002.png"
+          },
+          {
+            "n": 3,
+            "tag": "button",
+            "role": null,
+            "text": "تبديل المظهر",
+            "href": null,
+            "rect": {
+              "x": 513,
+              "y": 27,
+              "w": 32,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/ar-projects-alqawqaa-studio-tab-003.png"
+          },
+          {
+            "n": 4,
+            "tag": "a",
+            "role": null,
+            "text": "الرئيسية",
+            "href": "/ar/",
+            "rect": {
+              "x": 834,
+              "y": 133,
+              "w": 70,
+              "h": 23
+            },
+            "shot": "wcag-audit/shots/ar-projects-alqawqaa-studio-tab-004.png"
+          },
+          {
+            "n": 5,
+            "tag": "a",
+            "role": null,
+            "text": "الشيفرة المصدرية",
+            "href": "https://github.com/mosabsomaer/alqawqaa-studio",
+            "rect": {
+              "x": 751,
+              "y": 418,
+              "w": 153,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/ar-projects-alqawqaa-studio-tab-005.png"
+          },
+          {
+            "n": 6,
+            "tag": "a",
+            "role": null,
+            "text": "",
+            "href": "/_astro/form.BXyI_6-0.png",
+            "rect": {
+              "x": 312,
+              "y": 72,
+              "w": 656,
+              "h": 728
+            },
+            "shot": "wcag-audit/shots/ar-projects-alqawqaa-studio-tab-006.png"
+          },
+          {
+            "n": 7,
+            "tag": "a",
+            "role": null,
+            "text": "الرئيسية",
+            "href": "/ar/",
+            "rect": {
+              "x": 856,
+              "y": 654,
+              "w": 48,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/ar-projects-alqawqaa-studio-tab-007.png"
+          },
+          {
+            "n": 8,
+            "tag": "a",
+            "role": null,
+            "text": "خزنة",
+            "href": "/ar/projects/khazna/",
+            "rect": {
+              "x": 814,
+              "y": 654,
+              "w": 26,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/ar-projects-alqawqaa-studio-tab-008.png"
+          },
+          {
+            "n": 9,
+            "tag": "a",
+            "role": null,
+            "text": "route-hints",
+            "href": "/ar/projects/route-hints/",
+            "rect": {
+              "x": 720,
+              "y": 654,
+              "w": 78,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/ar-projects-alqawqaa-studio-tab-009.png"
+          },
+          {
+            "n": 10,
+            "tag": "a",
+            "role": null,
+            "text": "Alqawqaa Studio",
+            "href": "/ar/projects/alqawqaa-studio/",
+            "rect": {
+              "x": 585,
+              "y": 654,
+              "w": 119,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/ar-projects-alqawqaa-studio-tab-010.png"
+          }
+        ],
+        "invisible": [],
+        "obscured": [],
+        "trap": null,
+        "navigated": null,
+        "unreachable": [],
+        "skipLink": false,
+        "firstStop": "a \"مصعب عمير مهندس برمجيات\""
+      },
+      "targets": [
+        {
+          "tag": "a",
+          "text": "الرئيسية",
+          "size": "70x23",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "الرئيسية",
+          "size": "48x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "خزنة",
+          "size": "26x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "route-hints",
+          "size": "78x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "Alqawqaa Studio",
+          "size": "119x19",
+          "fails": false
+        }
+      ],
+      "reflow": {
+        "sideways": false,
+        "scrollWidth": 320,
+        "offenders": [],
+        "textLength": 603,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/ar-projects-alqawqaa-studio-320.png"
+      },
+      "zoom": {
+        "sideways": true,
+        "scrollWidth": 648,
+        "offenders": [
+          "<figure class=\"flex flex-col gap-2 sm:-mx-16\"><a href=\"/_astro/form.BXyI_6-0.png\" target=\"_blank\" class=\"overflow-hidden"
+        ],
+        "textLength": 603,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/ar-projects-alqawqaa-studio-zoom200.png"
+      },
+      "orientation": {
+        "sideways": false,
+        "scrollWidth": 844,
+        "offenders": [],
+        "textLength": 603,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/ar-projects-alqawqaa-studio-landscape.png"
+      },
+      "spacing": {
+        "clipped": [],
+        "shot": "wcag-audit/shots/ar-projects-alqawqaa-studio-spacing.png"
+      }
+    },
+    {
+      "path": "/en/projects/route-hints/",
+      "title": "route-hints | Mosab Omaer",
+      "lang": "en",
+      "dir": "ltr",
+      "hasMain": true,
+      "headings": [
+        "h1 route-hints",
+        "h2 What it does",
+        "h2 ",
+        "h2 "
+      ],
+      "links": [
+        {
+          "text": "Mosab Omaer Software Engineer",
+          "name": null,
+          "href": "/en/"
+        },
+        {
+          "text": "العربية",
+          "name": null,
+          "href": "/ar/projects/route-hints/"
+        },
+        {
+          "text": "Home",
+          "name": null,
+          "href": "/en/"
+        },
+        {
+          "text": "Source code",
+          "name": null,
+          "href": "https://github.com/mosabsomaer/route-hints"
+        },
+        {
+          "text": "Home",
+          "name": null,
+          "href": "/en/"
+        },
+        {
+          "text": "Khazna",
+          "name": null,
+          "href": "/en/projects/khazna/"
+        },
+        {
+          "text": "route-hints",
+          "name": null,
+          "href": "/en/projects/route-hints/"
+        },
+        {
+          "text": "Alqawqaa Studio",
+          "name": null,
+          "href": "/en/projects/alqawqaa-studio/"
+        }
+      ],
+      "images": [
+        {
+          "alt": "",
+          "src": "/_astro/avatar.Bo3_wxDq_1s0sHT.webp"
+        }
+      ],
+      "inputs": [],
+      "media": [],
+      "hover": [
+        {
+          "title": "Toggle theme",
+          "html": "<button type=\"button\" class=\"group/button focus-visible:border-ring focus-visible:ring-ring/30 aria-invalid:border-destr"
+        }
+      ],
+      "nav": [
+        "Mosab Omaer Software Engineer -> /en/",
+        "العربية -> /ar/projects/route-hints/",
+        "Home -> /en/",
+        "Khazna -> /en/projects/khazna/",
+        "route-hints -> /en/projects/route-hints/",
+        "Alqawqaa Studio -> /en/projects/alqawqaa-studio/"
+      ],
+      "help": [],
+      "labelInName": [],
+      "axe": {
+        "violations": [],
+        "needsReview": [
+          {
+            "rule": "aria-prohibited-attr",
+            "impact": "serious",
+            "help": "Elements must only use permitted ARIA attributes",
+            "criteria": [
+              "4.1.2"
+            ],
+            "modes": [
+              "phone-light",
+              "phone-dark",
+              "desktop-light"
+            ],
+            "nodes": [
+              {
+                "target": "span[aria-label=\"1 stars\"]",
+                "html": "<span class=\"flex items-center gap-1\" aria-label=\"1 stars\">",
+                "why": "  aria-label attribute is not well supported on \"span\" elements with no valid role attribute."
+              }
+            ]
+          }
+        ]
+      },
+      "keyboard": {
+        "stops": [
+          {
+            "n": 1,
+            "tag": "a",
+            "role": null,
+            "text": "Mosab Omaer Software Engineer",
+            "href": "/en/",
+            "rect": {
+              "x": 507,
+              "y": 23,
+              "w": 143,
+              "h": 39
+            },
+            "shot": "wcag-audit/shots/en-projects-route-hints-tab-001.png"
+          },
+          {
+            "n": 2,
+            "tag": "a",
+            "role": null,
+            "text": "العربية",
+            "href": "/ar/projects/route-hints/",
+            "rect": {
+              "x": 674,
+              "y": 27,
+              "w": 65,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/en-projects-route-hints-tab-002.png"
+          },
+          {
+            "n": 3,
+            "tag": "button",
+            "role": null,
+            "text": "Toggle theme",
+            "href": null,
+            "rect": {
+              "x": 739,
+              "y": 27,
+              "w": 32,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/en-projects-route-hints-tab-003.png"
+          },
+          {
+            "n": 4,
+            "tag": "a",
+            "role": null,
+            "text": "Home",
+            "href": "/en/",
+            "rect": {
+              "x": 376,
+              "y": 133,
+              "w": 64,
+              "h": 23
+            },
+            "shot": "wcag-audit/shots/en-projects-route-hints-tab-004.png"
+          },
+          {
+            "n": 5,
+            "tag": "a",
+            "role": null,
+            "text": "Source code",
+            "href": "https://github.com/mosabsomaer/route-hints",
+            "rect": {
+              "x": 376,
+              "y": 418,
+              "w": 137,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/en-projects-route-hints-tab-005.png"
+          },
+          {
+            "n": 6,
+            "tag": "pre",
+            "role": null,
+            "text": "// app/not-found.tsx \"use client\"; import { useRouteSuggesti",
+            "href": null,
+            "rect": {
+              "x": 377,
+              "y": 295,
+              "w": 526,
+              "h": 505
+            },
+            "shot": "wcag-audit/shots/en-projects-route-hints-tab-006.png"
+          },
+          {
+            "n": 7,
+            "tag": "a",
+            "role": null,
+            "text": "Home",
+            "href": "/en/",
+            "rect": {
+              "x": 376,
+              "y": 653,
+              "w": 42,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/en-projects-route-hints-tab-007.png"
+          },
+          {
+            "n": 8,
+            "tag": "a",
+            "role": null,
+            "text": "Khazna",
+            "href": "/en/projects/khazna/",
+            "rect": {
+              "x": 434,
+              "y": 653,
+              "w": 53,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/en-projects-route-hints-tab-008.png"
+          },
+          {
+            "n": 9,
+            "tag": "a",
+            "role": null,
+            "text": "route-hints",
+            "href": "/en/projects/route-hints/",
+            "rect": {
+              "x": 503,
+              "y": 653,
+              "w": 78,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/en-projects-route-hints-tab-009.png"
+          },
+          {
+            "n": 10,
+            "tag": "a",
+            "role": null,
+            "text": "Alqawqaa Studio",
+            "href": "/en/projects/alqawqaa-studio/",
+            "rect": {
+              "x": 597,
+              "y": 653,
+              "w": 119,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/en-projects-route-hints-tab-010.png"
+          }
+        ],
+        "invisible": [],
+        "obscured": [],
+        "trap": null,
+        "navigated": null,
+        "unreachable": [],
+        "skipLink": false,
+        "firstStop": "a \"Mosab Omaer Software Engineer\""
+      },
+      "targets": [
+        {
+          "tag": "a",
+          "text": "Home",
+          "size": "64x23",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "Home",
+          "size": "42x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "Khazna",
+          "size": "53x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "route-hints",
+          "size": "78x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "Alqawqaa Studio",
+          "size": "119x19",
+          "fails": false
+        }
+      ],
+      "reflow": {
+        "sideways": false,
+        "scrollWidth": 320,
+        "offenders": [],
+        "textLength": 972,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/en-projects-route-hints-320.png"
+      },
+      "zoom": {
+        "sideways": false,
+        "scrollWidth": 640,
+        "offenders": [],
+        "textLength": 972,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/en-projects-route-hints-zoom200.png"
+      },
+      "orientation": {
+        "sideways": false,
+        "scrollWidth": 844,
+        "offenders": [],
+        "textLength": 972,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/en-projects-route-hints-landscape.png"
+      },
+      "spacing": {
+        "clipped": [],
+        "shot": "wcag-audit/shots/en-projects-route-hints-spacing.png"
+      }
+    },
+    {
+      "path": "/ar/projects/route-hints/",
+      "title": "route-hints | مصعب عمير",
+      "lang": "ar",
+      "dir": "rtl",
+      "hasMain": true,
+      "headings": [
+        "h1 route-hints",
+        "h2 ماذا يقدم",
+        "h2 ",
+        "h2 "
+      ],
+      "links": [
+        {
+          "text": "مصعب عمير مهندس برمجيات",
+          "name": null,
+          "href": "/ar/"
+        },
+        {
+          "text": "English",
+          "name": null,
+          "href": "/en/projects/route-hints/"
+        },
+        {
+          "text": "الرئيسية",
+          "name": null,
+          "href": "/ar/"
+        },
+        {
+          "text": "الشيفرة المصدرية",
+          "name": null,
+          "href": "https://github.com/mosabsomaer/route-hints"
+        },
+        {
+          "text": "الرئيسية",
+          "name": null,
+          "href": "/ar/"
+        },
+        {
+          "text": "خزنة",
+          "name": null,
+          "href": "/ar/projects/khazna/"
+        },
+        {
+          "text": "route-hints",
+          "name": null,
+          "href": "/ar/projects/route-hints/"
+        },
+        {
+          "text": "Alqawqaa Studio",
+          "name": null,
+          "href": "/ar/projects/alqawqaa-studio/"
+        }
+      ],
+      "images": [
+        {
+          "alt": "",
+          "src": "/_astro/avatar.Bo3_wxDq_1s0sHT.webp"
+        }
+      ],
+      "inputs": [],
+      "media": [],
+      "hover": [
+        {
+          "title": "تبديل المظهر",
+          "html": "<button type=\"button\" class=\"group/button focus-visible:border-ring focus-visible:ring-ring/30 aria-invalid:border-destr"
+        }
+      ],
+      "nav": [
+        "مصعب عمير مهندس برمجيات -> /ar/",
+        "English -> /en/projects/route-hints/",
+        "الرئيسية -> /ar/",
+        "خزنة -> /ar/projects/khazna/",
+        "route-hints -> /ar/projects/route-hints/",
+        "Alqawqaa Studio -> /ar/projects/alqawqaa-studio/"
+      ],
+      "help": [],
+      "labelInName": [],
+      "axe": {
+        "violations": [],
+        "needsReview": [
+          {
+            "rule": "aria-prohibited-attr",
+            "impact": "serious",
+            "help": "Elements must only use permitted ARIA attributes",
+            "criteria": [
+              "4.1.2"
+            ],
+            "modes": [
+              "phone-light",
+              "phone-dark",
+              "desktop-light"
+            ],
+            "nodes": [
+              {
+                "target": "span[aria-label=\"1 نجمة\"]",
+                "html": "<span class=\"flex items-center gap-1\" aria-label=\"1 نجمة\">",
+                "why": "  aria-label attribute is not well supported on \"span\" elements with no valid role attribute."
+              }
+            ]
+          }
+        ]
+      },
+      "keyboard": {
+        "stops": [
+          {
+            "n": 1,
+            "tag": "a",
+            "role": null,
+            "text": "مصعب عمير مهندس برمجيات",
+            "href": "/ar/",
+            "rect": {
+              "x": 648,
+              "y": 23,
+              "w": 122,
+              "h": 39
+            },
+            "shot": "wcag-audit/shots/ar-projects-route-hints-tab-001.png"
+          },
+          {
+            "n": 2,
+            "tag": "a",
+            "role": null,
+            "text": "English",
+            "href": "/en/projects/route-hints/",
+            "rect": {
+              "x": 545,
+              "y": 27,
+              "w": 78,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/ar-projects-route-hints-tab-002.png"
+          },
+          {
+            "n": 3,
+            "tag": "button",
+            "role": null,
+            "text": "تبديل المظهر",
+            "href": null,
+            "rect": {
+              "x": 513,
+              "y": 27,
+              "w": 32,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/ar-projects-route-hints-tab-003.png"
+          },
+          {
+            "n": 4,
+            "tag": "a",
+            "role": null,
+            "text": "الرئيسية",
+            "href": "/ar/",
+            "rect": {
+              "x": 834,
+              "y": 133,
+              "w": 70,
+              "h": 23
+            },
+            "shot": "wcag-audit/shots/ar-projects-route-hints-tab-004.png"
+          },
+          {
+            "n": 5,
+            "tag": "a",
+            "role": null,
+            "text": "الشيفرة المصدرية",
+            "href": "https://github.com/mosabsomaer/route-hints",
+            "rect": {
+              "x": 751,
+              "y": 386,
+              "w": 153,
+              "h": 32
+            },
+            "shot": "wcag-audit/shots/ar-projects-route-hints-tab-005.png"
+          },
+          {
+            "n": 6,
+            "tag": "pre",
+            "role": null,
+            "text": "// app/not-found.tsx \"use client\"; import { useRouteSuggesti",
+            "href": null,
+            "rect": {
+              "x": 377,
+              "y": 295,
+              "w": 526,
+              "h": 505
+            },
+            "shot": "wcag-audit/shots/ar-projects-route-hints-tab-006.png"
+          },
+          {
+            "n": 7,
+            "tag": "a",
+            "role": null,
+            "text": "الرئيسية",
+            "href": "/ar/",
+            "rect": {
+              "x": 856,
+              "y": 653,
+              "w": 48,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/ar-projects-route-hints-tab-007.png"
+          },
+          {
+            "n": 8,
+            "tag": "a",
+            "role": null,
+            "text": "خزنة",
+            "href": "/ar/projects/khazna/",
+            "rect": {
+              "x": 814,
+              "y": 653,
+              "w": 26,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/ar-projects-route-hints-tab-008.png"
+          },
+          {
+            "n": 9,
+            "tag": "a",
+            "role": null,
+            "text": "route-hints",
+            "href": "/ar/projects/route-hints/",
+            "rect": {
+              "x": 720,
+              "y": 653,
+              "w": 78,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/ar-projects-route-hints-tab-009.png"
+          },
+          {
+            "n": 10,
+            "tag": "a",
+            "role": null,
+            "text": "Alqawqaa Studio",
+            "href": "/ar/projects/alqawqaa-studio/",
+            "rect": {
+              "x": 585,
+              "y": 653,
+              "w": 119,
+              "h": 19
+            },
+            "shot": "wcag-audit/shots/ar-projects-route-hints-tab-010.png"
+          }
+        ],
+        "invisible": [],
+        "obscured": [],
+        "trap": null,
+        "navigated": null,
+        "unreachable": [],
+        "skipLink": false,
+        "firstStop": "a \"مصعب عمير مهندس برمجيات\""
+      },
+      "targets": [
+        {
+          "tag": "a",
+          "text": "الرئيسية",
+          "size": "70x23",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "الرئيسية",
+          "size": "48x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "خزنة",
+          "size": "26x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "route-hints",
+          "size": "78x19",
+          "fails": false
+        },
+        {
+          "tag": "a",
+          "text": "Alqawqaa Studio",
+          "size": "119x19",
+          "fails": false
+        }
+      ],
+      "reflow": {
+        "sideways": false,
+        "scrollWidth": 320,
+        "offenders": [],
+        "textLength": 930,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/ar-projects-route-hints-320.png"
+      },
+      "zoom": {
+        "sideways": false,
+        "scrollWidth": 640,
+        "offenders": [],
+        "textLength": 930,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/ar-projects-route-hints-zoom200.png"
+      },
+      "orientation": {
+        "sideways": false,
+        "scrollWidth": 844,
+        "offenders": [],
+        "textLength": 930,
+        "rotateMessage": false,
+        "shot": "wcag-audit/shots/ar-projects-route-hints-landscape.png"
+      },
+      "spacing": {
+        "clipped": [],
+        "shot": "wcag-audit/shots/ar-projects-route-hints-spacing.png"
+      }
+    }
+  ],
+  "navOrder": [],
+  "help": [
+    {
+      "path": "/en/",
+      "help": [
+        "Book a call (body)"
+      ]
+    },
+    {
+      "path": "/ar/",
+      "help": [
+        "احجز مكالمة (body)"
+      ]
+    },
+    {
+      "path": "/en/projects/khazna/",
+      "help": []
+    },
+    {
+      "path": "/ar/projects/khazna/",
+      "help": []
+    },
+    {
+      "path": "/en/projects/alqawqaa-studio/",
+      "help": []
+    },
+    {
+      "path": "/ar/projects/alqawqaa-studio/",
+      "help": []
+    },
+    {
+      "path": "/en/projects/route-hints/",
+      "help": []
+    },
+    {
+      "path": "/ar/projects/route-hints/",
+      "help": []
+    }
+  ]
+}

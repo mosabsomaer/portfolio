@@ -1,25 +1,63 @@
 ---
 import "../styles/global.css";
-import Header from "../components/Header.astro";
+import Footer from "@/components/Footer.astro";
+import Header from "@/components/Header.astro";
+import PaperPlane from "@/components/PaperPlane.astro";
+import { getDirection, type Locale } from "@/i18n/config";
+// Same files global.css loads, so Vite gives them the same hashed URL and the preload is reused.
+import interLatin from "@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url";
+import newsreaderLatin from "@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2?url";
+import notoArabic from "@fontsource-variable/noto-sans-arabic/files/noto-sans-arabic-arabic-wght-normal.woff2?url";
 
 interface Props {
-  title?: string;
+	title: string;
+	description?: string;
+	locale: Locale;
 }
 
-const { title = "portfolio" } = Astro.props;
+const { title, description, locale } = Astro.props;
+
+// Fonts are otherwise found only after the CSS downloads and parses. When they land after
+// the hero has been split, SplitText (autoSplit) re-splits it and that resets LCP to font time.
+// Preload only what this locale's hero uses.
+const preloadFonts =
+	getDirection(locale) === "rtl" ? [notoArabic] : [interLatin, newsreaderLatin];
 ---
 
 <!doctype html>
-<html lang="en" class="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="generator" content={Astro.generator} />
-    <title>{title}</title>
-  </head>
-  <body class="min-h-screen bg-neutral-950 text-white">
-    <Header />
-    <slot />
-  </body>
+<html lang={locale} dir={getDirection(locale)}>
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		{preloadFonts.map((href) => <link rel="preload" href={href} as="font" type="font/woff2" crossorigin />)}
+		<meta name="generator" content={Astro.generator} />
+		<title>{title}</title>
+		{description && <meta name="description" content={description} />}
+		<script is:inline>
+			document.documentElement.classList.add("js");
+			const stored = localStorage.getItem("theme");
+			const prefersDark = matchMedia("(prefers-color-scheme: dark)").matches;
+			document.documentElement.classList.toggle("dark", stored ? stored === "dark" : prefersDark);
+		</script>
+	</head>
+	<body class="min-h-screen bg-background text-foreground antialiased">
+		<div
+			data-referral-banner
+			hidden
+			class="flex justify-center px-4 py-2 text-muted-foreground"
+		>
+		</div>
+		<Header locale={locale} />
+		<slot />
+		<Footer locale={locale} />
+		<PaperPlane />
+		<script>
+			import "@/lib/page-transition";
+			import "@/lib/scroll-float";
+			import "@/lib/paper-plane";
+			import { initReferralBanner } from "@/lib/referral";
+			initReferralBanner();
+		</script>
+	</body>
 </html>

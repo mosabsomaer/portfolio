@@ -1,0 +1,70 @@
+---
+import Divider from "@/components/home/Divider.astro";
+import { openSource } from "@/data/open-source";
+import { profile } from "@/data/profile";
+import type { Locale } from "@/i18n/config";
+import { getMessages } from "@/i18n/messages";
+
+interface Props {
+	locale: Locale;
+}
+
+const { locale } = Astro.props;
+const t = getMessages(locale);
+const [timeBefore, timeAfter] = t.footer.localTime.split("{time}");
+
+// A second way to reach every page besides the home cards (WCAG 2.4.5 Multiple Ways).
+const pages = [
+	{ href: `/${locale}/`, label: t.project.back },
+	...openSource.map((project) => ({
+		href: `/${locale}/projects/${project.slug}/`,
+		label: project.name[locale],
+	})),
+];
+const here = Astro.url.pathname.replace(/\/?$/, "/");
+---
+
+<div class="mx-auto flex max-w-xl flex-col gap-12 px-6 pb-16">
+	<Divider />
+	<footer class="flex flex-col gap-1 text-sm text-muted-foreground">
+		<nav aria-label={t.footer.nav} class="mb-2">
+			<ul class="flex flex-wrap gap-x-4 gap-y-1">
+				{
+					pages.map((page) => (
+						<li>
+							<a
+								href={page.href}
+								aria-current={page.href === here ? "page" : undefined}
+								class="underline underline-offset-4 hover:text-foreground aria-[current=page]:text-foreground aria-[current=page]:no-underline"
+							>
+								{page.label}
+							</a>
+						</li>
+					))
+				}
+			</ul>
+		</nav>
+		<p data-local-time data-time-zone={profile.timeZone} hidden>
+			{timeBefore}<time class="text-foreground tabular-nums"></time>{timeAfter}
+		</p>
+		<p>© {new Date().getFullYear()} {t.profile.name}</p>
+	</footer>
+</div>
+
+<script>
+	const localTime = document.querySelector<HTMLElement>("[data-local-time]");
+	const clock = localTime?.querySelector("time");
+	if (localTime && clock) {
+		const format = new Intl.DateTimeFormat(document.documentElement.lang, {
+			hour: "numeric",
+			minute: "2-digit",
+			timeZone: localTime.dataset.timeZone,
+		});
+		const tick = () => {
+			clock.textContent = format.format(new Date());
+		};
+		tick();
+		localTime.hidden = false;
+		setInterval(tick, 30_000);
+	}
+</script>

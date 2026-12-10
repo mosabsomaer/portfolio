@@ -1,0 +1,129 @@
+---
+import { Code } from "astro:components";
+import BrandIcon from "@/components/home/BrandIcon.astro";
+import Divider from "@/components/home/Divider.astro";
+import SectionTitle from "@/components/home/SectionTitle.astro";
+import Shot from "@/components/home/Shot.astro";
+import StackBadges from "@/components/home/StackBadges.astro";
+import StarIcon from "@/components/home/StarIcon.astro";
+import { buttonVariants } from "@/components/ui/button";
+import { type OpenSourceProject, openSource } from "@/data/open-source";
+import { profile } from "@/data/profile";
+import { type Locale, locales } from "@/i18n/config";
+import { getMessages } from "@/i18n/messages";
+import Layout from "@/layouts/Layout.astro";
+import { getStars } from "@/lib/github";
+
+export function getStaticPaths() {
+	return locales.flatMap((lang) =>
+		openSource.map((project) => ({
+			params: { lang, slug: project.slug },
+			props: { project },
+		})),
+	);
+}
+
+interface Props {
+	project: OpenSourceProject;
+}
+
+const { project } = Astro.props;
+const locale = Astro.params.lang as Locale;
+const t = getMessages(locale);
+const stars = (await getStars(profile.githubUser)).get(project.repo);
+const name = project.name[locale];
+const meta = [
+	String(project.year),
+	project.license && t.project.license.replace("{license}", project.license),
+].filter(Boolean);
+---
+
+<Layout title={`${name} | ${t.site.name}`} description={project.description[locale]} locale={locale}>
+	<main class="mx-auto flex max-w-xl flex-col gap-12 px-6 pt-20 pb-16">
+		<section class="flex flex-col gap-6">
+			<a
+				href={`/${locale}/`}
+				class="flex w-fit items-center gap-1.5 text-sm text-muted-foreground transition-colors hover:text-foreground"
+			>
+				<svg class="size-4 rtl:rotate-180" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+				{t.project.back}
+			</a>
+			<div class="flex flex-col gap-2">
+				<h1 class="font-serif text-3xl ltr:italic">{name}</h1>
+				<p class="flex items-center gap-1 text-xs text-muted-foreground">
+					{meta.join(" · ")}
+					{
+						stars ? (
+							<span class="flex items-center gap-1" aria-label={`${stars} ${t.openSource.stars}`}>
+								· <StarIcon class="size-3" />
+								{stars}
+							</span>
+						) : null
+					}
+				</p>
+			</div>
+			<p class="text-muted-foreground">{project.about[locale]}</p>
+			<div class="flex items-center gap-2">
+				{
+					project.site && (
+						<a href={project.site} target="_blank" rel="noopener" class={buttonVariants({ size: "sm" })}>
+							{t.project.visitSite}
+						</a>
+					)
+				}
+				<a
+					href={`${profile.links.github}/${project.repo}`}
+					target="_blank"
+					rel="noopener"
+					class={buttonVariants({ variant: project.site ? "outline" : "default", size: "sm" })}
+				>
+					<BrandIcon name="github" />
+					{t.project.source}
+				</a>
+			</div>
+		</section>
+
+		{project.cover && <Shot shot={project.cover} locale={locale} priority />}
+
+		<Divider />
+
+		<section class="flex flex-col gap-4" aria-labelledby="features">
+			<SectionTitle id="features">{t.project.features}</SectionTitle>
+			<ul class="flex list-disc flex-col gap-1.5 ps-5 text-sm text-muted-foreground marker:text-border">
+				{project.features.map((feature) => <li>{feature[locale]}</li>)}
+			</ul>
+		</section>
+
+		{
+			project.code && (
+				<section class="flex flex-col gap-4" aria-labelledby="usage">
+					<SectionTitle id="usage">{t.project.usage}</SectionTitle>
+					<div dir="ltr" class="overflow-hidden rounded-xl border text-sm">
+						<Code
+							code={project.code.source}
+							lang={project.code.lang}
+							themes={{ light: "github-light-default", dark: "github-dark-default" }}
+							class="p-4"
+						/>
+					</div>
+				</section>
+			)
+		}
+
+		<section class="flex flex-col gap-4" aria-labelledby="stack">
+			<SectionTitle id="stack">{t.project.stack}</SectionTitle>
+			<StackBadges items={project.stack} />
+		</section>
+
+		{
+			project.gallery && (
+				<section class="flex flex-col gap-8" aria-labelledby="screens">
+					<SectionTitle id="screens">{t.project.screens}</SectionTitle>
+					{project.gallery.map((shot) => (
+						<Shot shot={shot} locale={locale} />
+					))}
+				</section>
+			)
+		}
+	</main>
+</Layout>

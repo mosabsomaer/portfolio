@@ -1,18 +1,37 @@
 {
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "services": {
-    "web": {
-      "root": "apps/web",
-      "framework": "astro",
-      "installCommand": "cd ../.. && bun install"
-    }
-  },
-  "rewrites": [
-    {
-      "source": "/(.*)",
-      "destination": {
-        "service": "web"
-      }
-    }
-  ]
+	"$schema": "https://openapi.vercel.sh/vercel.json",
+	"services": {
+		"web": {
+			"root": "apps/web",
+			"framework": "astro",
+			"installCommand": "cd ../.. && bun install --frozen-lockfile"
+		}
+	},
+	"rewrites": [
+		{
+			"source": "/(.*)",
+			"destination": {
+				"service": "web"
+			}
+		}
+	],
+	"headers": [
+		{
+			"source": "/(.*)",
+			"headers": [
+				{ "key": "Content-Security-Policy", "value": "frame-ancestors 'none'" },
+				{ "key": "X-Content-Type-Options", "value": "nosniff" },
+				{ "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+			]
+		},
+		{
+			"source": "/((?:en|ar)/?)?",
+			"headers": [
+				{
+					"key": "Link",
+					"value": "</en/>; rel=\"alternate\"; hreflang=\"en\", </ar/>; rel=\"alternate\"; hreflang=\"ar\", </en/>; rel=\"alternate\"; hreflang=\"x-default\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+				}
+			]
+		}
+	]
 }

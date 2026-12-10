@@ -15,7 +15,7 @@ pnpm-debug.log*
 
 # environment variables
 .env
-.env.production
+.env.*
 
 # macOS-specific files
 .DS_Store
@@ -25,3 +25,7 @@ pnpm-debug.log*
 
 !.env.schema
 /src/env.ts
+
+# Playwright
+test-results/
+playwright-report/

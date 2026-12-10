@@ -1,0 +1,13 @@
+---
+// Paper plane that flies down the screen as the page scrolls (see lib/paper-plane.ts).
+// Icon: Phosphor "paper-plane-tilt" duotone (MIT), https://phosphoricons.com
+import Plane from "@/assets/paper-plane.svg";
+---
+
+<div
+	data-paper-plane
+	aria-hidden="true"
+	class="pointer-events-none invisible fixed top-0 left-0 z-40 text-primary"
+>
+	<Plane width={28} height={28} />
+</div>

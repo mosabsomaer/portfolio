@@ -1,0 +1,13 @@
+---
+interface Props {
+	id: string;
+}
+
+const { id } = Astro.props;
+---
+
+<h2 id={id} class="flex items-center gap-2 text-sm font-medium">
+	<slot name="icon" />
+	{/* Scroll float (src/lib/scroll-float.ts). overflow-hidden clips the letters as they rise in. */}
+	<span data-animate="float" class="inline-block overflow-hidden"><slot /></span>
+</h2>
