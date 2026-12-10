@@ -38,7 +38,8 @@ gsap.matchMedia().add(
 			title.setAttribute("aria-hidden", "true");
 			SplitText.create(title, {
 				aria: "none",
-				type: rtl ? "words" : "chars",
+				// "words,chars" keeps every word in one unbreakable box so it never splits across lines.
+				type: rtl ? "words" : "words,chars",
 				autoSplit: true,
 				onSplit: (self) =>
 					gsap.fromTo(
