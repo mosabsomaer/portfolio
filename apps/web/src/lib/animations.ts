@@ -40,9 +40,11 @@ gsap.matchMedia().add(
 
 		// Name: letters (or words) rise, start red, and settle into the normal text color.
 		SplitText.create(name, {
-			type: rtl ? "words" : "chars",
+			// "words,chars": each word is wrapped in one unbreakable box, so lines only ever break
+			// between words, never in the middle of one.
+			type: rtl ? "words" : "words,chars",
 			charsClass: "split-red",
-			wordsClass: "split-red",
+			wordsClass: rtl ? "split-red" : "split-word",
 			autoSplit: true, // re-split once fonts load so pieces line up with the real font
 			onSplit: (self) => {
 				const pieces = rtl ? self.words : self.chars;
